@@ -1,5 +1,70 @@
 [
   {
+    "cve_id": "CVE-2026-138113",
+    "description": "A flaw has been found in metadist synaplan up to 5.6.6. This vulnerability affects the function getUserIdFromRequest of the file backend/src/Controller/LegacyApiController.php of the component Legacy Api PHP WordPress-compatibility Endpoint. Executing a manipulation of the argument user_id can lead to missing authentication. It is possible to launch the attack remotely. The exploit has been published and may be used. Upgrading to version 5.6.7 is able to resolve this issue. This patch is called 644267a350db537327acb719bb1e21de28d8e179. Upgrading the affected component is recommended.",
+    "cvss_score": 7.3,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-287",
+      "CWE-306"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.6,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.3,
+      "cvss_component": 42.6,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-138113",
+    "osv_fixed_versions": [
+      {
+        "package": null,
+        "ecosystem": null,
+        "fixed": "644267a350db537327acb719bb1e21de28d8e179",
+        "repo": "https://github.com/metadist/synaplan"
+      }
+    ],
+    "affected": [
+      "wordpress/wordpress",
+      "php/php"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-11-29T05:18:02.397",
+    "nvd_last_modified": "2026-11-29T05:18:07.280",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-11-29T13:21:34.238285+00:00",
+    "osv_checked": "2026-11-29"
+  },
+  {
     "cve_id": "CVE-2026-134129",
     "description": "smalot/pdfparser before 2.14.0 contains an inefficient algorithmic complexity vulnerability that allows remote attackers to cause a denial of service by submitting a crafted PDF with deeply nested unbalanced parentheses in a content-stream string. Attackers can exploit the regex-based string isolation loop in PDFObject::formatContent(), which rescans growing content on each pass to produce O(n^2) processing time, causing a small PDF to stall or exhaust PHP worker resources for seconds to minutes.",
     "cvss_score": 7.5,
@@ -6622,7 +6687,8 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-25T11:19:23.843588+00:00",
-    "osv_checked": "2026-11-25"
+    "osv_checked": "2026-11-25",
+    "affected_cpe_check": "no_cpes:2026-11-29"
   },
   {
     "cve_id": "CVE-2026-121155",
@@ -7636,7 +7702,8 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-25T00:48:04.053718+00:00",
-    "osv_checked": "2026-11-25"
+    "osv_checked": "2026-11-25",
+    "affected_cpe_check": "no_cpes:2026-11-29"
   },
   {
     "cve_id": "CVE-2026-136412",
@@ -7754,7 +7821,8 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-25T00:48:04.052812+00:00",
-    "osv_checked": "2026-11-25"
+    "osv_checked": "2026-11-25",
+    "affected_cpe_check": "no_cpes:2026-11-29"
   },
   {
     "cve_id": "CVE-2026-121482",
@@ -8716,7 +8784,8 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-24T02:57:29.318396+00:00",
-    "osv_checked": "2026-11-24"
+    "osv_checked": "2026-11-24",
+    "affected_cpe_check": "no_cpes:2026-11-29"
   },
   {
     "cve_id": "CVE-2026-120787",
@@ -8772,7 +8841,8 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-24T02:57:29.318380+00:00",
-    "osv_checked": "2026-11-24"
+    "osv_checked": "2026-11-24",
+    "affected_cpe_check": "no_cpes:2026-11-29"
   },
   {
     "cve_id": "CVE-2026-131914",
@@ -11944,7 +12014,8 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-21T01:32:36.048193+00:00",
-    "osv_checked": "2026-11-21"
+    "osv_checked": "2026-11-21",
+    "affected_cpe_check": "no_cpes:2026-11-29"
   },
   {
     "cve_id": "CVE-2026-125695",
@@ -12294,7 +12365,8 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-21T01:32:36.045776+00:00",
-    "osv_checked": "2026-11-21"
+    "osv_checked": "2026-11-21",
+    "affected_cpe_check": "no_cpes:2026-11-29"
   },
   {
     "cve_id": "CVE-2026-95517",
