@@ -1,5 +1,768 @@
 [
   {
+    "cve_id": "CVE-2026-80326",
+    "description": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
+    "cvss_score": 8.8,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-281"
+    ],
+    "epss_score": 0.00605,
+    "epss_percentile": 0.5041,
+    "kev": true,
+    "kev_date_added": "2026-12-04",
+    "kev_due_date": "2026-12-07",
+    "kev_ransomware_use": false,
+    "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "kev_notes": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+    "risk_score": 56.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 8.8,
+      "cvss_component": 30.8,
+      "cvss_weight": "35.0% of (CVSS/10)",
+      "epss_raw": 0.00605,
+      "epss_component": 0.2,
+      "epss_weight": "40.0% of EPSS probability",
+      "kev_bonus": 25.0,
+      "kev_weight": "flat +25.0 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": false
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": null,
+    "osv_fixed_versions": [],
+    "affected": [
+      "ping identity/pingidm"
+    ],
+    "matched_keywords": [
+      "CISA KEV"
+    ],
+    "source": "kev",
+    "published": "2026-12-02T21:18:17.590",
+    "nvd_last_modified": "2026-12-04T20:25:30.027",
+    "vuln_status": "Analyzed",
+    "nvd_fix_versions": [
+      {
+        "vendor": "pingidentity",
+        "product": "pingidm",
+        "fixed": "7.0.4",
+        "fix_type": "up_to_and_including"
+      },
+      {
+        "vendor": "pingidentity",
+        "product": "pingidm",
+        "fixed": "7.1.6",
+        "fix_type": "up_to_and_including"
+      },
+      {
+        "vendor": "pingidentity",
+        "product": "pingidm",
+        "fixed": "7.2.2",
+        "fix_type": "up_to_and_including"
+      },
+      {
+        "vendor": "pingidentity",
+        "product": "pingidm",
+        "fixed": "7.3.3",
+        "fix_type": "up_to_and_including"
+      },
+      {
+        "vendor": "pingidentity",
+        "product": "pingidm",
+        "fixed": "7.4.3",
+        "fix_type": "up_to_and_including"
+      }
+    ],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-05T00:58:12.697088+00:00",
+    "osv_checked": "2026-12-05"
+  },
+  {
+    "cve_id": "CVE-2026-80325",
+    "description": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. New installations of versions 8.1.2, 8.0.3, and 7.5.4 are unaffected by default, but upgrading to one of these versions requires a configuration update.",
+    "cvss_score": 9.9,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-732"
+    ],
+    "epss_score": 0.00697,
+    "epss_percentile": 0.54434,
+    "kev": true,
+    "kev_date_added": "2026-12-04",
+    "kev_due_date": "2026-12-07",
+    "kev_ransomware_use": false,
+    "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "kev_notes": "https://support.pingidentity.com/s/article/PingIDM-SECADV202607 ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
+    "risk_score": 59.9,
+    "risk_score_breakdown": {
+      "cvss_raw": 9.9,
+      "cvss_component": 34.6,
+      "cvss_weight": "35.0% of (CVSS/10)",
+      "epss_raw": 0.00697,
+      "epss_component": 0.3,
+      "epss_weight": "40.0% of EPSS probability",
+      "kev_bonus": 25.0,
+      "kev_weight": "flat +25.0 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": false
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": null,
+    "osv_fixed_versions": [],
+    "affected": [
+      "ping identity/pingidm"
+    ],
+    "matched_keywords": [
+      "CISA KEV"
+    ],
+    "source": "kev",
+    "published": "2026-12-02T21:18:17.430",
+    "nvd_last_modified": "2026-12-04T20:25:14.417",
+    "vuln_status": "Analyzed",
+    "nvd_fix_versions": [
+      {
+        "vendor": "pingidentity",
+        "product": "pingidm",
+        "fixed": "7.3.3",
+        "fix_type": "up_to_and_including"
+      },
+      {
+        "vendor": "pingidentity",
+        "product": "pingidm",
+        "fixed": "7.4.3",
+        "fix_type": "up_to_and_including"
+      },
+      {
+        "vendor": "pingidentity",
+        "product": "pingidm",
+        "fixed": "7.5.3",
+        "fix_type": "up_to_and_including"
+      },
+      {
+        "vendor": "pingidentity",
+        "product": "pingidm",
+        "fixed": "8.0.2",
+        "fix_type": "up_to_and_including"
+      },
+      {
+        "vendor": "pingidentity",
+        "product": "pingidm",
+        "fixed": "8.1.1",
+        "fix_type": "up_to_and_including"
+      }
+    ],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-05T00:58:12.697078+00:00",
+    "osv_checked": "2026-12-05"
+  },
+  {
+    "cve_id": "CVE-2026-139934",
+    "description": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
+    "cvss_score": 9.8,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-863"
+    ],
+    "epss_score": 0.01499,
+    "epss_percentile": 0.75151,
+    "kev": true,
+    "kev_date_added": "2026-12-04",
+    "kev_due_date": "2026-12-07",
+    "kev_ransomware_use": false,
+    "kev_required_action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+    "kev_notes": "Additional vendor guidance must be followed to ensure full remediation, including rotating affected credentials and secrets and investigating unexpected activity on systems and services they grant access to. For more information, please see: https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934 ; https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478 ; https://learn.microsoft.com/en-us/azure/service-health/impacted-resources-security#viewing-impacted-resources-for-security-advisories-on-the-service-health-portal ; BOD 26-04: https://www.cisa.gov/news-events/directives/bod-26-04-prioritizing-security-updates-based-risk ; Forensics Triage Requirements: https://www.cisa.gov/news-events/directives/bod-26-04-implementation-guidance-prioritizing-security-updates-based-risk ; https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
+    "risk_score": 59.9,
+    "risk_score_breakdown": {
+      "cvss_raw": 9.8,
+      "cvss_component": 34.3,
+      "cvss_weight": "35.0% of (CVSS/10)",
+      "epss_raw": 0.01499,
+      "epss_component": 0.6,
+      "epss_weight": "40.0% of EPSS probability",
+      "kev_bonus": 25.0,
+      "kev_weight": "flat +25.0 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": false
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": null,
+    "osv_fixed_versions": [],
+    "affected": [
+      "microsoft/azure api management (apim)"
+    ],
+    "matched_keywords": [
+      "CISA KEV",
+      "news: reported exploited"
+    ],
+    "source": "kev",
+    "published": "2026-12-04T00:19:11.340",
+    "nvd_last_modified": "2026-12-04T20:26:02.720",
+    "vuln_status": "Analyzed",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [
+      {
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      }
+    ],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-05T00:58:12.697063+00:00",
+    "osv_checked": "2026-12-05"
+  },
+  {
+    "cve_id": "CVE-2026-135458",
+    "description": "A path traversal vulnerability was identified in GitHub Enterprise Server that allowed a normal authenticated user to cause Git LFS object verification to retrieve attacker-controlled link metadata and send internally authenticated requests to attacker-selected services, potentially leading to root code execution on the GitHub Enterprise Server appliance through a downstream service. Exploitation required network access, attacker-controlled link metadata, a successful verification size check, and a reachable downstream takeover path for code execution; no administrator role or victim interaction was required, and private mode did not prevent the reported exploit. This vulnerability affected all GitHub Enterprise Server versions prior to 3.23 and was fixed in versions 3.22.7, 3.21.12, 3.20.14, and 3.19.18. This vulnerability was reported via the GitHub Bug Bounty program.",
+    "cvss_score": 8.5,
+    "cvss_version": "CVSS V40",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-918"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 49.6,
+    "risk_score_breakdown": {
+      "cvss_raw": 8.5,
+      "cvss_component": 49.6,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": null,
+    "osv_fixed_versions": [],
+    "affected": [],
+    "matched_keywords": [
+      "GitHub Enterprise"
+    ],
+    "source": "nvd",
+    "published": "2026-12-04T17:19:06.050",
+    "nvd_last_modified": "2026-12-04T17:19:06.050",
+    "vuln_status": "Received",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-05T00:58:12.696322+00:00",
+    "osv_checked": "2026-12-05"
+  },
+  {
+    "cve_id": "CVE-2022-3180",
+    "description": "The WPGateway Plugin for WordPress is vulnerable to privilege escalation in versions up to, and including, 3.5. This allows unauthenticated attackers to create arbitrary malicious administrator accounts.",
+    "cvss_score": 9.8,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-288",
+      "CWE-290"
+    ],
+    "epss_score": 0.10902,
+    "epss_percentile": 0.95999,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 38.7,
+    "risk_score_breakdown": {
+      "cvss_raw": 9.8,
+      "cvss_component": 34.3,
+      "cvss_weight": "35.0% of (CVSS/10)",
+      "epss_raw": 0.10902,
+      "epss_component": 4.4,
+      "epss_weight": "40.0% of EPSS probability",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +25.0 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": false
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": null,
+    "osv_fixed_versions": [],
+    "affected": [],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2025-02-11T22:15:24.180",
+    "nvd_last_modified": "2026-12-04T17:19:01.237",
+    "vuln_status": "Modified",
+    "nvd_fix_versions": [
+      {
+        "vendor": "wpgateway",
+        "product": "wpgateway",
+        "fixed": "3.5",
+        "fix_type": "up_to_and_including"
+      }
+    ],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-05T00:58:12.695214+00:00",
+    "osv_checked": "2026-12-05"
+  },
+  {
+    "cve_id": "CVE-2025-20191",
+    "description": "A vulnerability in the Switch Integrated Security Features (SISF) of Cisco IOS Software, Cisco IOS XE Software, Cisco NX-OS Software, and Cisco Wireless LAN Controller (WLC) AireOS Software could allow an unauthenticated, adjacent attacker to cause a denial of service (DoS) condition on an affected device.\r\n\r\nThis vulnerability is due to the incorrect handling of DHCPv6 packets. An attacker could exploit this vulnerability by sending a crafted DHCPv6 packet to an affected device. A successful exploit could allow the attacker to cause the device to reload, resulting in a DoS condition.",
+    "cvss_score": 7.4,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "ADJACENT_NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-805"
+    ],
+    "epss_score": 0.00248,
+    "epss_percentile": 0.17259,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 26.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.4,
+      "cvss_component": 25.9,
+      "cvss_weight": "35.0% of (CVSS/10)",
+      "epss_raw": 0.00248,
+      "epss_component": 0.1,
+      "epss_weight": "40.0% of EPSS probability",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +25.0 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": false
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": null,
+    "osv_fixed_versions": [],
+    "affected": [
+      "cisco/ios"
+    ],
+    "matched_keywords": [],
+    "source": "nvd",
+    "published": "2025-05-07T18:15:39.110",
+    "nvd_last_modified": "2026-12-04T19:30:35.230",
+    "vuln_status": "Analyzed",
+    "nvd_fix_versions": [
+      {
+        "vendor": "cisco",
+        "product": "ios_xe",
+        "fixed": "16.12",
+        "fix_type": "before"
+      }
+    ],
+    "nvd_reference_links": [
+      {
+        "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-sisf-dos-ZGwt4DdY",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      }
+    ],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-05T00:58:12.695030+00:00",
+    "osv_checked": "2026-12-05"
+  },
+  {
+    "cve_id": "CVE-2026-145025",
+    "description": "Grav API plugin before 1.1.21 validates the client-supplied admin_base_url or Origin header with PHP parse_url() but places the raw string in password reset links, so a backslash-containing URL passes the host check while browsers resolve it to an attacker host. An unauthenticated attacker who knows a user's email address can request a reset via /api/v1/auth/forgot-password, and when the victim clicks the genuine emailed link the reset token is sent to the attacker, enabling account takeover including super-admins.",
+    "cvss_score": 9.6,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED"
+    },
+    "cwe_ids": [
+      "CWE-436"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 56.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 9.6,
+      "cvss_component": 56.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": null,
+    "osv_fixed_versions": [],
+    "affected": [
+      "php/php"
+    ],
+    "matched_keywords": [],
+    "source": "nvd",
+    "published": "2026-12-04T17:19:26.177",
+    "nvd_last_modified": "2026-12-04T20:19:23.310",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-05T00:58:12.694960+00:00",
+    "osv_checked": "2026-12-05"
+  },
+  {
+    "cve_id": "CVE-2026-145179",
+    "description": "StoreEngine plugin for WordPress before 2.7.1 contains a missing authorization vulnerability that exposes webhook signing secrets and incoming endpoint keys through storeengine/v1 REST routes. Unauthenticated attackers can read these secrets and send validly signed requests to the incoming webhook receiver to mark unpaid orders as paid, change order status, adjust stock, or modify customers.",
+    "cvss_score": 8.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 47.8,
+    "risk_score_breakdown": {
+      "cvss_raw": 8.2,
+      "cvss_component": 47.8,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": null,
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-04T17:19:51.680",
+    "nvd_last_modified": "2026-12-04T20:19:30.097",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-05T00:58:12.694285+00:00",
+    "osv_checked": "2026-12-05"
+  },
+  {
+    "cve_id": "CVE-2026-145051",
+    "description": "WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers to log in as any account by matching usernames on the configured WordPress site. Attackers holding a WordPress account with the victim's username can POST credentials to login.json.php to take over AVideo accounts, including administrators.",
+    "cvss_score": 9.8,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-287"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 57.2,
+    "risk_score_breakdown": {
+      "cvss_raw": 9.8,
+      "cvss_component": 57.2,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-145051",
+    "osv_fixed_versions": [
+      {
+        "package": null,
+        "ecosystem": null,
+        "fixed": "ed8161091beb3242d2f971fcdc0d0a74e353b430",
+        "repo": "https://github.com/wwbn/avideo"
+      }
+    ],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-04T17:19:33.107",
+    "nvd_last_modified": "2026-12-04T17:19:33.317",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-05T00:58:12.694277+00:00",
+    "osv_checked": "2026-12-05"
+  },
+  {
+    "cve_id": "CVE-2025-15041",
+    "description": "The BackWPup \u2013 WordPress Backup & Restore Plugin plugin for WordPress is vulnerable to unauthorized modification of data that can lead to privilege escalation due to a missing capability check on the save_site_option() function in all versions 5.0.0 to 5.6.2. This makes it possible for authenticated attackers, with level access and above, to update arbitrary options on the WordPress site. This can be leveraged to update the default role for registration to administrator and enable user registration for attackers to gain administrative user access to a vulnerable site.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "HIGH",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "epss_score": 0.00446,
+    "epss_percentile": 0.4051,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 25.4,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 25.2,
+      "cvss_weight": "35.0% of (CVSS/10)",
+      "epss_raw": 0.00446,
+      "epss_component": 0.2,
+      "epss_weight": "40.0% of EPSS probability",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +25.0 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": false
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": null,
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-02-19T07:17:36.367",
+    "nvd_last_modified": "2026-12-04T17:19:03.557",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-05T00:58:12.692568+00:00",
+    "osv_checked": "2026-12-05"
+  },
+  {
+    "cve_id": "CVE-2024-10633",
+    "description": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to arbitrary shortcode execution in all versions up to, and including, 8.8.0 (Business), up to, and including, 21.8.0 (Developer), and up to, and including, 31.8.0 (Agency). This is due to the software allowing users to execute an action that does not properly validate a value before running do_shortcode. This makes it possible for unauthenticated attackers to execute arbitrary shortcodes. NOTE: The three variations of this software (Business, Developer, and Agency) share the same plugin slug, so you may get an alert even if you are running the latest version of any of the pieces of software. In these cases it is safe to dismiss the notice once you've confirmed your site is on a patched version of the applicable software.",
+    "cvss_score": 7.3,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-95"
+    ],
+    "epss_score": 0.00572,
+    "epss_percentile": 0.48763,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 25.8,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.3,
+      "cvss_component": 25.6,
+      "cvss_weight": "35.0% of (CVSS/10)",
+      "epss_raw": 0.00572,
+      "epss_component": 0.2,
+      "epss_weight": "40.0% of EPSS probability",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +25.0 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": false
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": null,
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2025-01-26T06:15:23.137",
+    "nvd_last_modified": "2026-12-04T17:19:03.030",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-05T00:58:12.692539+00:00",
+    "osv_checked": "2026-12-05"
+  },
+  {
+    "cve_id": "CVE-2024-10574",
+    "description": "The Quiz Maker Business, Developer, and Agency plugins for WordPress is vulnerable to unauthorized modification of data due to a missing capability check on the 'ays_save_google_credentials' function in all versions up to, and including, 8.8.0 (Business), up to, and including, 21.8.0 (Developer), and up to, and including, 31.8.0 (Agency). This makes it possible for unauthenticated attackers to modify the Google Sheets integration credentials within the plugin's settings. Because the 'client_id' parameter is not sanitized or escaped when used in output, this vulnerability could also be leveraged to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. NOTE: The three variations of this software (Business, Developer, and Agency) share the same plugin slug, so you may get an alert even if you are running the latest version of any of the pieces of software. In these cases it is safe to dismiss the notice once you've confirmed your site is on a patched version of the applicable software.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "epss_score": 0.00481,
+    "epss_percentile": 0.43147,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 25.4,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 25.2,
+      "cvss_weight": "35.0% of (CVSS/10)",
+      "epss_raw": 0.00481,
+      "epss_component": 0.2,
+      "epss_weight": "40.0% of EPSS probability",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +25.0 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": false
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": null,
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2025-01-26T06:15:22.790",
+    "nvd_last_modified": "2026-12-04T17:19:02.847",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-05T00:58:12.692528+00:00",
+    "osv_checked": "2026-12-05"
+  },
+  {
     "cve_id": "CVE-2026-136858",
     "description": "In JetBrains TeamCity before 2026.3, 2026.2.3, 2026.1.7 authentication bypass during agent registration allowed takeover of authorized build agents",
     "cvss_score": 9.1,
@@ -34,8 +797,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 32.3,
+    "epss_score_prev": 0.01352,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -88,7 +851,7 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": null,
+    "risk_score_prev": 43.8,
     "epss_score_prev": null,
     "osv_id": null,
     "osv_fixed_versions": [],
@@ -142,7 +905,7 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": null,
+    "risk_score_prev": 46.7,
     "epss_score_prev": null,
     "osv_id": null,
     "osv_fixed_versions": [],
@@ -196,7 +959,7 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": null,
+    "risk_score_prev": 57.2,
     "epss_score_prev": null,
     "osv_id": null,
     "osv_fixed_versions": [],
@@ -250,7 +1013,7 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": null,
+    "risk_score_prev": 52.5,
     "epss_score_prev": null,
     "osv_id": null,
     "osv_fixed_versions": [],
@@ -304,7 +1067,7 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": null,
+    "risk_score_prev": 42.0,
     "epss_score_prev": null,
     "osv_id": "CVE-2026-144962",
     "osv_fixed_versions": [
@@ -365,8 +1128,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 85.5,
-    "epss_score_prev": null,
+    "risk_score_prev": 51.9,
+    "epss_score_prev": 0.01841,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -442,8 +1205,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 41.4,
-    "epss_score_prev": null,
+    "risk_score_prev": 25.0,
+    "epss_score_prev": 0.00595,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -496,8 +1259,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 54.8,
-    "epss_score_prev": null,
+    "risk_score_prev": 33.2,
+    "epss_score_prev": 0.00694,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -550,8 +1313,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 54.8,
-    "epss_score_prev": null,
+    "risk_score_prev": 33.2,
+    "epss_score_prev": 0.00668,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -604,8 +1367,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 47.8,
-    "epss_score_prev": null,
+    "risk_score_prev": 28.9,
+    "epss_score_prev": 0.00584,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -658,8 +1421,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 41.4,
-    "epss_score_prev": null,
+    "risk_score_prev": 25.1,
+    "epss_score_prev": 0.00649,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -712,8 +1475,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 30.9,
-    "epss_score_prev": null,
+    "risk_score_prev": 18.7,
+    "epss_score_prev": 0.00292,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -766,8 +1529,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 29.8,
-    "epss_score_prev": null,
+    "risk_score_prev": 18.2,
+    "epss_score_prev": 0.00659,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -820,8 +1583,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 30.9,
-    "epss_score_prev": null,
+    "risk_score_prev": 18.7,
+    "epss_score_prev": 0.0019,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -874,8 +1637,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 49.6,
-    "epss_score_prev": null,
+    "risk_score_prev": 30.0,
+    "epss_score_prev": 0.00483,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -928,8 +1691,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 54.8,
-    "epss_score_prev": null,
+    "risk_score_prev": 33.2,
+    "epss_score_prev": 0.00687,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -982,8 +1745,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 43.8,
-    "epss_score_prev": null,
+    "risk_score_prev": 26.5,
+    "epss_score_prev": 0.00809,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1036,8 +1799,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 50.2,
-    "epss_score_prev": null,
+    "risk_score_prev": 30.3,
+    "epss_score_prev": 0.00534,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1090,8 +1853,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 41.4,
-    "epss_score_prev": null,
+    "risk_score_prev": 24.9,
+    "epss_score_prev": 0.00251,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1144,8 +1907,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 49.6,
-    "epss_score_prev": null,
+    "risk_score_prev": 30.1,
+    "epss_score_prev": 0.00646,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1198,8 +1961,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 54.8,
-    "epss_score_prev": null,
+    "risk_score_prev": 33.2,
+    "epss_score_prev": 0.00635,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1252,8 +2015,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 55.4,
-    "epss_score_prev": null,
+    "risk_score_prev": 33.4,
+    "epss_score_prev": 0.00531,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1306,8 +2069,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 44.9,
-    "epss_score_prev": null,
+    "risk_score_prev": 27.3,
+    "epss_score_prev": 0.00888,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1360,8 +2123,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 40.3,
-    "epss_score_prev": null,
+    "risk_score_prev": 24.5,
+    "epss_score_prev": 0.00838,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1414,8 +2177,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 29.8,
-    "epss_score_prev": null,
+    "risk_score_prev": 18.1,
+    "epss_score_prev": 0.00458,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1468,8 +2231,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 49.6,
-    "epss_score_prev": null,
+    "risk_score_prev": 29.9,
+    "epss_score_prev": 0.002,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1522,8 +2285,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 54.3,
-    "epss_score_prev": null,
+    "risk_score_prev": 32.7,
+    "epss_score_prev": 0.00202,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1576,8 +2339,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 49.6,
-    "epss_score_prev": null,
+    "risk_score_prev": 29.9,
+    "epss_score_prev": 0.002,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1630,8 +2393,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 54.3,
-    "epss_score_prev": null,
+    "risk_score_prev": 32.7,
+    "epss_score_prev": 0.00227,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1684,8 +2447,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 49.6,
-    "epss_score_prev": null,
+    "risk_score_prev": 29.9,
+    "epss_score_prev": 0.00142,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1738,8 +2501,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 49.6,
-    "epss_score_prev": null,
+    "risk_score_prev": 29.9,
+    "epss_score_prev": 0.00239,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1792,8 +2555,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 49.6,
-    "epss_score_prev": null,
+    "risk_score_prev": 29.9,
+    "epss_score_prev": 0.00215,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1846,8 +2609,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 49.6,
-    "epss_score_prev": null,
+    "risk_score_prev": 29.9,
+    "epss_score_prev": 0.00226,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1900,8 +2663,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 54.3,
-    "epss_score_prev": null,
+    "risk_score_prev": 33.0,
+    "epss_score_prev": 0.00967,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -1954,8 +2717,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 56.0,
-    "epss_score_prev": null,
+    "risk_score_prev": 34.1,
+    "epss_score_prev": 0.01145,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -2008,8 +2771,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 51.3,
-    "epss_score_prev": null,
+    "risk_score_prev": 31.1,
+    "epss_score_prev": 0.00764,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -2062,8 +2825,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 41.4,
-    "epss_score_prev": null,
+    "risk_score_prev": 24.9,
+    "epss_score_prev": 0.00266,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -2116,8 +2879,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 26.3,
-    "epss_score_prev": 0.0027,
+    "risk_score_prev": 26.5,
+    "epss_score_prev": 0.00719,
     "osv_id": "CVE-2026-124303",
     "osv_fixed_versions": [],
     "affected": [
@@ -2170,8 +2933,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 26.3,
-    "epss_score_prev": 0.0018,
+    "risk_score_prev": 26.4,
+    "epss_score_prev": 0.00399,
     "osv_id": "CVE-2026-124297",
     "osv_fixed_versions": [],
     "affected": [
@@ -2224,8 +2987,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 57.2,
-    "epss_score_prev": null,
+    "risk_score_prev": 34.6,
+    "epss_score_prev": 0.00855,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -2236,7 +2999,7 @@
     ],
     "source": "nvd",
     "published": "2026-12-03T14:19:13.973",
-    "nvd_last_modified": "2026-12-04T16:23:38.603",
+    "nvd_last_modified": "2026-12-04T17:19:11.017",
     "vuln_status": "Deferred",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
@@ -2280,8 +3043,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 47.2,
-    "epss_score_prev": null,
+    "risk_score_prev": 28.6,
+    "epss_score_prev": 0.00641,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -2336,8 +3099,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 43.8,
-    "epss_score_prev": null,
+    "risk_score_prev": 26.5,
+    "epss_score_prev": 0.0083,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -2448,8 +3211,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 25.4,
-    "epss_score_prev": 0.00552,
+    "risk_score_prev": 25.5,
+    "epss_score_prev": 0.00675,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -2504,8 +3267,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 25.4,
-    "epss_score_prev": 0.0054,
+    "risk_score_prev": 25.5,
+    "epss_score_prev": 0.00659,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -2560,8 +3323,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 25.4,
-    "epss_score_prev": 0.00552,
+    "risk_score_prev": 25.5,
+    "epss_score_prev": 0.00675,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -2616,8 +3379,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 42.6,
-    "epss_score_prev": null,
+    "risk_score_prev": 26.2,
+    "epss_score_prev": 0.01428,
     "osv_id": "CVE-2026-144468",
     "osv_fixed_versions": [
       {
@@ -2675,8 +3438,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 35.2,
-    "epss_score_prev": 0.00605,
+    "risk_score_prev": 35.3,
+    "epss_score_prev": 0.00743,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -3956,8 +4719,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 28.8,
-    "epss_score_prev": 0.0137,
+    "risk_score_prev": 28.9,
+    "epss_score_prev": 0.0161,
     "osv_id": "CVE-2026-142691",
     "osv_fixed_versions": [
       {
@@ -4301,8 +5064,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 34.7,
-    "epss_score_prev": 0.01025,
+    "risk_score_prev": 35.1,
+    "epss_score_prev": 0.01914,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -4777,7 +5540,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 26.5,
-    "epss_score_prev": 0.00662,
+    "epss_score_prev": 0.00829,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -5114,7 +5877,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 26.6,
-    "epss_score_prev": 0.00949,
+    "epss_score_prev": 0.01023,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -6575,8 +7338,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 35.3,
-    "epss_score_prev": 0.00868,
+    "risk_score_prev": 35.4,
+    "epss_score_prev": 0.00998,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -7051,7 +7814,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 33.2,
-    "epss_score_prev": 0.00707,
+    "epss_score_prev": 0.00842,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -9546,8 +10309,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 34.6,
-    "epss_score_prev": 0.00803,
+    "risk_score_prev": 34.7,
+    "epss_score_prev": 0.00946,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -9610,7 +10373,7 @@
     ],
     "source": "nvd",
     "published": "2026-11-30T18:18:27.203",
-    "nvd_last_modified": "2026-12-03T18:33:44.733",
+    "nvd_last_modified": "2026-12-04T21:17:39.873",
     "vuln_status": "Awaiting Analysis",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
@@ -9655,7 +10418,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 31.3,
-    "epss_score_prev": 0.01353,
+    "epss_score_prev": 0.01333,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -9802,7 +10565,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 24.6,
-    "epss_score_prev": 0.00336,
+    "epss_score_prev": 0.00331,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -9894,7 +10657,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 24.6,
-    "epss_score_prev": 0.00309,
+    "epss_score_prev": 0.00316,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -10412,7 +11175,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 28.2,
-    "epss_score_prev": 0.02169,
+    "epss_score_prev": 0.02137,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -10503,8 +11266,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 27.4,
-    "epss_score_prev": 0.00375,
+    "risk_score_prev": 27.5,
+    "epss_score_prev": 0.00384,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -10917,7 +11680,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 25.8,
-    "epss_score_prev": 0.00377,
+    "epss_score_prev": 0.00537,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -11137,7 +11900,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 25.8,
-    "epss_score_prev": 0.00467,
+    "epss_score_prev": 0.00576,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -11724,8 +12487,8 @@
     "matched_keywords": [],
     "source": "nvd",
     "published": "2026-11-27T19:16:59.050",
-    "nvd_last_modified": "2026-11-30T18:18:31.367",
-    "vuln_status": "Received",
+    "nvd_last_modified": "2026-12-04T20:11:37.507",
+    "vuln_status": "Deferred",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
     "severity": null,
@@ -18729,7 +19492,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 55.8,
-    "epss_score_prev": 0.01055,
+    "epss_score_prev": 0.01121,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -18800,8 +19563,8 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": 47.5,
-    "epss_score_prev": 0.14544,
+    "risk_score_prev": 47.7,
+    "epss_score_prev": 0.14952,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -19415,8 +20178,8 @@
     "matched_keywords": [],
     "source": "nvd",
     "published": "2026-11-24T19:18:17.163",
-    "nvd_last_modified": "2026-11-30T19:17:52.670",
-    "vuln_status": "Received",
+    "nvd_last_modified": "2026-12-04T17:08:44.137",
+    "vuln_status": "Awaiting Analysis",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
     "severity": null,
@@ -19461,7 +20224,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 34.8,
-    "epss_score_prev": 0.01342,
+    "epss_score_prev": 0.01313,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -19599,8 +20362,8 @@
     ],
     "source": "nvd",
     "published": "2026-11-24T13:17:31.607",
-    "nvd_last_modified": "2026-11-24T14:18:17.337",
-    "vuln_status": "Received",
+    "nvd_last_modified": "2026-12-04T19:32:40.583",
+    "vuln_status": "Deferred",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
     "severity": null,
@@ -19953,8 +20716,8 @@
     ],
     "source": "nvd",
     "published": "2026-11-23T15:17:45.000",
-    "nvd_last_modified": "2026-11-23T16:17:36.723",
-    "vuln_status": "Received",
+    "nvd_last_modified": "2026-12-04T20:11:37.507",
+    "vuln_status": "Deferred",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
     "severity": null,
@@ -20146,8 +20909,8 @@
     "matched_keywords": [],
     "source": "nvd",
     "published": "2026-11-24T01:17:32.987",
-    "nvd_last_modified": "2026-11-24T14:18:16.800",
-    "vuln_status": "Received",
+    "nvd_last_modified": "2026-12-04T20:11:37.507",
+    "vuln_status": "Deferred",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
     "severity": null,
@@ -20386,8 +21149,8 @@
     ],
     "source": "nvd",
     "published": "2026-11-23T18:17:15.937",
-    "nvd_last_modified": "2026-11-23T19:17:36.620",
-    "vuln_status": "Received",
+    "nvd_last_modified": "2026-12-04T20:11:37.507",
+    "vuln_status": "Deferred",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
     "severity": null,
@@ -20489,7 +21252,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 26.6,
-    "epss_score_prev": 0.01019,
+    "epss_score_prev": 0.01011,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -24466,7 +25229,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 32.0,
-    "epss_score_prev": 0.00602,
+    "epss_score_prev": 0.00625,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -24595,7 +25358,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-20T18:39:15.046833+00:00",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2025-42884",
@@ -24651,7 +25414,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-20T18:39:15.046822+00:00",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-55216",
@@ -24969,7 +25732,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 26.3,
-    "epss_score_prev": 0.00314,
+    "epss_score_prev": 0.00331,
     "osv_id": "CVE-2026-84786",
     "osv_fixed_versions": [
       {
@@ -25033,8 +25796,15 @@
     },
     "risk_score_prev": 34.5,
     "epss_score_prev": 0.00588,
-    "osv_id": null,
-    "osv_fixed_versions": [],
+    "osv_id": "CVE-2026-121481",
+    "osv_fixed_versions": [
+      {
+        "package": null,
+        "ecosystem": null,
+        "fixed": "e6d19b7ea82019f3b12f1dc6c291e4d7bda36e39",
+        "repo": "https://github.com/openssl/openssl"
+      }
+    ],
     "affected": [
       "openssl/openssl"
     ],
@@ -25048,8 +25818,8 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-20T18:39:15.045561+00:00",
-    "osv_checked": "2026-11-20",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "osv_checked": "2026-12-05",
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-107494",
@@ -25274,7 +26044,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-20T18:39:15.042479+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-25"
   },
   {
@@ -25957,7 +26727,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-20T18:39:15.041173+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-25"
   },
   {
@@ -27213,8 +27983,8 @@
     ],
     "source": "nvd",
     "published": "2026-11-19T16:21:26.227",
-    "nvd_last_modified": "2026-11-19T19:17:28.773",
-    "vuln_status": "Received",
+    "nvd_last_modified": "2026-12-04T20:11:37.507",
+    "vuln_status": "Deferred",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
     "severity": null,
@@ -27289,7 +28059,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.106796+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -27359,7 +28129,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.106238+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -27429,7 +28199,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.106041+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -27499,7 +28269,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.105749+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -27554,7 +28324,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.104910+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -27609,7 +28379,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.104903+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -27664,8 +28434,8 @@
     "matched_keywords": [],
     "source": "nvd",
     "published": "2026-11-19T16:21:28.150",
-    "nvd_last_modified": "2026-11-19T21:18:01.020",
-    "vuln_status": "Received",
+    "nvd_last_modified": "2026-12-04T20:11:37.507",
+    "vuln_status": "Deferred",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
     "severity": null,
@@ -27899,8 +28669,15 @@
     },
     "risk_score_prev": 31.6,
     "epss_score_prev": 0.01879,
-    "osv_id": null,
-    "osv_fixed_versions": [],
+    "osv_id": "CVE-2026-129291",
+    "osv_fixed_versions": [
+      {
+        "package": null,
+        "ecosystem": null,
+        "fixed": "bbc92cfe9a4f00a72bff5766b17842b0425b0050",
+        "repo": "https://github.com/php/php-src"
+      }
+    ],
     "affected": [
       "php/php"
     ],
@@ -27914,7 +28691,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.104864+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -28018,8 +28795,15 @@
     },
     "risk_score_prev": 27.0,
     "epss_score_prev": 0.00318,
-    "osv_id": null,
-    "osv_fixed_versions": [],
+    "osv_id": "CVE-2026-128090",
+    "osv_fixed_versions": [
+      {
+        "package": null,
+        "ecosystem": null,
+        "fixed": "bbc92cfe9a4f00a72bff5766b17842b0425b0050",
+        "repo": "https://github.com/php/php-src"
+      }
+    ],
     "affected": [
       "php/php",
       "openssl/openssl"
@@ -28034,7 +28818,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.104847+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -28074,8 +28858,15 @@
     },
     "risk_score_prev": 28.8,
     "epss_score_prev": 0.003,
-    "osv_id": null,
-    "osv_fixed_versions": [],
+    "osv_id": "CVE-2026-128064",
+    "osv_fixed_versions": [
+      {
+        "package": null,
+        "ecosystem": null,
+        "fixed": "bbc92cfe9a4f00a72bff5766b17842b0425b0050",
+        "repo": "https://github.com/php/php-src"
+      }
+    ],
     "affected": [
       "php/php"
     ],
@@ -28089,7 +28880,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.104839+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -28130,8 +28921,15 @@
     },
     "risk_score_prev": 30.6,
     "epss_score_prev": 0.00429,
-    "osv_id": null,
-    "osv_fixed_versions": [],
+    "osv_id": "CVE-2026-127960",
+    "osv_fixed_versions": [
+      {
+        "package": null,
+        "ecosystem": null,
+        "fixed": "bbc92cfe9a4f00a72bff5766b17842b0425b0050",
+        "repo": "https://github.com/php/php-src"
+      }
+    ],
     "affected": [
       "php/php"
     ],
@@ -28145,7 +28943,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.104827+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -28321,14 +29119,14 @@
     ],
     "source": "nvd",
     "published": "2026-11-19T13:17:32.840",
-    "nvd_last_modified": "2026-11-19T17:18:35.513",
-    "vuln_status": "Received",
+    "nvd_last_modified": "2026-12-04T20:11:37.507",
+    "vuln_status": "Deferred",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.104125+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -28385,7 +29183,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.104117+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-25"
   },
   {
@@ -28442,7 +29240,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.104108+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -28499,7 +29297,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.104098+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -28614,7 +29412,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.104077+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -28789,7 +29587,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T10:20:26.799495+00:00",
-    "osv_checked": "2026-11-19"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-131068",
@@ -28858,7 +29656,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T10:20:26.798351+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -28913,7 +29711,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T10:20:26.796936+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -28971,7 +29769,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T10:20:26.796379+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -29028,7 +29826,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T10:20:26.796371+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -29562,7 +30360,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.859105+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -29632,7 +30430,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.859052+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -29702,7 +30500,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858968+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -29772,7 +30570,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858951+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -29842,7 +30640,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858869+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -29912,7 +30710,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858831+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -29988,7 +30786,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858824+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -30064,7 +30862,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858804+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -30134,7 +30932,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858788+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -30204,7 +31002,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858724+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -30274,7 +31072,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858717+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -30344,7 +31142,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858699+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -30414,7 +31212,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858681+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -30484,7 +31282,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858673+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -30554,7 +31352,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858646+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -30624,7 +31422,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858639+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -30694,7 +31492,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858631+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -30764,7 +31562,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858614+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -30834,7 +31632,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858596+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -30904,7 +31702,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858568+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -30974,7 +31772,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858529+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -31044,7 +31842,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858476+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -31114,7 +31912,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858469+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -31184,7 +31982,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858347+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -31254,7 +32052,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858340+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -31324,7 +32122,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858332+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -31394,7 +32192,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858324+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -31464,7 +32262,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858248+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -31534,7 +32332,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858185+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -31604,7 +32402,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858176+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -31674,7 +32472,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858169+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -31744,7 +32542,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858160+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-23"
   },
   {
@@ -31814,7 +32612,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858152+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -31884,7 +32682,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858081+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -31954,7 +32752,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858074+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -32024,7 +32822,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.858030+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -32460,7 +33258,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.857560+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -32704,7 +33502,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.857533+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -32761,7 +33559,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.856694+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -32934,7 +33732,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.856662+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -32991,7 +33789,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.856654+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -33049,7 +33847,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.856646+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -33107,7 +33905,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.856638+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -33164,7 +33962,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.856628+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -33221,7 +34019,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.856608+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -33278,7 +34076,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.856600+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -37397,7 +38195,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-17T23:33:40.767360+00:00",
     "osv_checked": "2026-11-17",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-124709",
@@ -37459,7 +38257,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-17T23:33:40.767354+00:00",
     "osv_checked": "2026-11-17",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-107493",
@@ -37497,7 +38295,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 27.0,
-    "epss_score_prev": 0.0015,
+    "epss_score_prev": 0.00156,
     "osv_id": "CVE-2026-107493",
     "osv_fixed_versions": [
       {
@@ -37521,7 +38319,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-17T23:33:40.767346+00:00",
     "osv_checked": "2026-11-17",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-131106",
@@ -40471,7 +41269,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 29.2,
-    "epss_score_prev": 0.00305,
+    "epss_score_prev": 0.00306,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -42887,7 +43685,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-17T23:33:40.766344+00:00",
     "osv_checked": "2026-11-17",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-107904",
@@ -42942,7 +43740,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-17T23:33:40.766314+00:00",
     "osv_checked": "2026-12-01",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2019-25535",
@@ -42997,7 +43795,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-17T23:33:40.766050+00:00",
     "osv_checked": "2026-12-01",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2019-25534",
@@ -43052,7 +43850,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-17T23:33:40.766042+00:00",
     "osv_checked": "2026-12-01",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2019-25480",
@@ -43107,7 +43905,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-17T23:33:40.766033+00:00",
     "osv_checked": "2026-12-01",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2012-10038",
@@ -43162,7 +43960,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-17T23:33:40.766025+00:00",
     "osv_checked": "2026-12-01",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2012-10033",
@@ -43217,7 +44015,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-17T23:33:40.766016+00:00",
     "osv_checked": "2026-12-01",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-21609",
@@ -43466,7 +44264,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-17T15:59:11.564215+00:00",
     "osv_checked": "2026-11-17",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-12239",
@@ -43893,7 +44691,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-17T04:32:54.415698+00:00",
     "osv_checked": "2026-12-01",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-130371",
@@ -43955,7 +44753,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-17T04:32:54.415691+00:00",
     "osv_checked": "2026-12-01",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-130369",
@@ -44079,7 +44877,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-17T04:32:54.415675+00:00",
     "osv_checked": "2026-12-01",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-126526",
@@ -44273,7 +45071,6 @@
       "apache/axis"
     ],
     "matched_keywords": [
-      "news: reported exploited",
       "CISA KEV"
     ],
     "source": "nvd",
@@ -44394,7 +45191,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-16T20:28:55.805082+00:00",
     "osv_checked": "2026-11-30",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-95691",
@@ -44456,7 +45253,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-16T20:28:55.805064+00:00",
     "osv_checked": "2026-11-16",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-88823",
@@ -44518,7 +45315,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-16T20:28:55.805058+00:00",
     "osv_checked": "2026-11-16",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-107496",
@@ -44580,7 +45377,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-16T20:28:55.805050+00:00",
     "osv_checked": "2026-11-16",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-106396",
@@ -44774,7 +45571,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-16T20:28:55.804305+00:00",
     "osv_checked": "2026-11-30",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-111559",
@@ -60674,7 +61471,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-12T00:42:35.375456+00:00",
     "osv_checked": "2026-11-26",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-41096",
@@ -63544,7 +64341,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 31.2,
-    "epss_score_prev": 0.01001,
+    "epss_score_prev": 0.01006,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -63637,7 +64434,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 31.2,
-    "epss_score_prev": 0.01023,
+    "epss_score_prev": 0.01002,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -65788,7 +66585,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 27.4,
-    "epss_score_prev": 0.00257,
+    "epss_score_prev": 0.00251,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -65881,7 +66678,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 26.3,
-    "epss_score_prev": 0.00349,
+    "epss_score_prev": 0.00342,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -65974,7 +66771,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 24.6,
-    "epss_score_prev": 0.00334,
+    "epss_score_prev": 0.00327,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -66067,7 +66864,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 27.4,
-    "epss_score_prev": 0.00335,
+    "epss_score_prev": 0.00327,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -66229,7 +67026,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 27.4,
-    "epss_score_prev": 0.00333,
+    "epss_score_prev": 0.00325,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -67526,7 +68323,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 27.5,
-    "epss_score_prev": 0.00388,
+    "epss_score_prev": 0.00379,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -68165,7 +68962,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 27.5,
-    "epss_score_prev": 0.0039,
+    "epss_score_prev": 0.00381,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -68445,7 +69242,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 24.6,
-    "epss_score_prev": 0.00266,
+    "epss_score_prev": 0.0026,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -81654,7 +82451,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 27.5,
-    "epss_score_prev": 0.0045,
+    "epss_score_prev": 0.00446,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -81898,7 +82695,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-10T20:52:44.153573+00:00",
     "osv_checked": "2026-11-25",
-    "affected_cpe_check": "no_cpes:2026-11-17"
+    "affected_cpe_check": "ok"
   },
   {
     "cve_id": "CVE-2026-119921",
@@ -81937,7 +82734,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 24.6,
-    "epss_score_prev": 0.00307,
+    "epss_score_prev": 0.003,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -91580,7 +92377,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-06T21:33:45.144009+00:00",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-121580",
@@ -91911,7 +92708,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-06T21:33:45.142773+00:00",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-22572",
@@ -91949,7 +92746,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 25.5,
-    "epss_score_prev": 0.00638,
+    "epss_score_prev": 0.0063,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -93329,7 +94126,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-06T15:57:36.504048+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -93614,7 +94411,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-06T15:57:36.503997+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -93728,7 +94525,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-06T15:57:36.503975+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -93785,7 +94582,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-06T15:57:36.503964+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -93842,7 +94639,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-06T15:57:36.503954+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -93899,7 +94696,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-06T15:57:36.503943+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -94184,7 +94981,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-06T15:57:36.503865+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -95438,7 +96235,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-05T09:30:22.708742+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-23"
   },
   {
@@ -95822,7 +96619,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 31.1,
-    "epss_score_prev": 0.00823,
+    "epss_score_prev": 0.00852,
     "osv_id": "CVE-2025-11561",
     "osv_fixed_versions": [],
     "affected": [],
@@ -96220,7 +97017,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-05T00:57:27.684914+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -96430,7 +97227,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-05T00:57:27.684882+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -101282,7 +102079,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 33.8,
-    "epss_score_prev": 0.00541,
+    "epss_score_prev": 0.00505,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -104386,7 +105183,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 29.2,
-    "epss_score_prev": 0.00361,
+    "epss_score_prev": 0.00362,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -107324,7 +108121,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-03T21:48:38.006948+00:00",
     "osv_checked": "2026-11-17",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2011-4899",
@@ -107713,7 +108510,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-03T16:16:08.090895+00:00",
     "osv_checked": "2026-11-17",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-106971",
@@ -107776,7 +108573,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-03T16:16:08.090168+00:00",
     "osv_checked": "2026-11-03",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-76124",
@@ -109656,7 +110453,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-02T23:32:32.955879+00:00",
     "osv_checked": "2026-11-16",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2019-1543",
@@ -110317,7 +111114,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-02T15:45:14.614308+00:00",
     "osv_checked": "2026-11-30",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-73696",
@@ -110372,7 +111169,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-02T15:45:14.614297+00:00",
     "osv_checked": "2026-11-30",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-73695",
@@ -110427,7 +111224,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-02T15:45:14.614284+00:00",
     "osv_checked": "2026-11-30",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-105600",
@@ -110482,7 +111279,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-02T15:45:14.614269+00:00",
     "osv_checked": "2026-11-30",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-103420",
@@ -110537,7 +111334,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-02T15:45:14.614257+00:00",
     "osv_checked": "2026-11-30",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-102802",
@@ -129709,8 +130506,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 90.2,
-    "epss_score_prev": 0.81624,
+    "risk_score_prev": 88.1,
+    "epss_score_prev": 0.76191,
     "osv_id": "CVE-2026-48356",
     "osv_fixed_versions": [],
     "affected": [
@@ -131878,7 +132675,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 25.6,
-    "epss_score_prev": 0.0011,
+    "epss_score_prev": 0.00112,
     "osv_id": "CVE-2026-35603",
     "osv_fixed_versions": [
       {
@@ -132121,7 +132918,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 34.5,
-    "epss_score_prev": 0.0052,
+    "epss_score_prev": 0.00529,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -132242,7 +133039,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 26.4,
-    "epss_score_prev": 0.00535,
+    "epss_score_prev": 0.00545,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -138064,7 +138861,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 32.2,
-    "epss_score_prev": 0.00882,
+    "epss_score_prev": 0.00902,
     "osv_id": "CVE-2026-40484",
     "osv_fixed_versions": [
       {
@@ -138418,7 +139215,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 34.5,
-    "epss_score_prev": 0.00504,
+    "epss_score_prev": 0.00515,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -152670,8 +153467,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 30.3,
-    "epss_score_prev": 0.00623,
+    "risk_score_prev": 30.4,
+    "epss_score_prev": 0.00647,
     "osv_id": "CVE-2026-41587",
     "osv_fixed_versions": [
       {
@@ -152732,8 +153529,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 33.1,
-    "epss_score_prev": 0.0062,
+    "risk_score_prev": 33.2,
+    "epss_score_prev": 0.00644,
     "osv_id": "CVE-2026-41203",
     "osv_fixed_versions": [
       {
@@ -152795,7 +153592,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 33.2,
-    "epss_score_prev": 0.00677,
+    "epss_score_prev": 0.00644,
     "osv_id": "CVE-2026-41202",
     "osv_fixed_versions": [
       {
@@ -153763,7 +154560,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 25.9,
-    "epss_score_prev": 0.00646,
+    "epss_score_prev": 0.00691,
     "osv_id": "CVE-2026-42498",
     "osv_fixed_versions": [
       {
@@ -176852,7 +177649,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 25.9,
-    "epss_score_prev": 0.00671,
+    "epss_score_prev": 0.00718,
     "osv_id": "CVE-2026-53404",
     "osv_fixed_versions": [
       {
@@ -221644,7 +222441,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-22T17:41:17.481869+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -221714,7 +222511,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-22T17:41:17.481863+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -227588,7 +228385,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-21T07:39:59.121739+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -228084,7 +228881,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-21T07:39:59.120997+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -229064,7 +229861,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-21T07:39:59.119309+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -229274,7 +230071,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-21T07:39:59.118861+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -248395,7 +249192,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 26.4,
-    "epss_score_prev": 0.00388,
+    "epss_score_prev": 0.00408,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -248457,7 +249254,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 26.4,
-    "epss_score_prev": 0.00487,
+    "epss_score_prev": 0.00498,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -251120,7 +251917,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-20T21:59:40.126564+00:00",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-85298",
@@ -253519,7 +254316,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 29.4,
-    "epss_score_prev": 0.00102,
+    "epss_score_prev": 0.00105,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -255127,7 +255924,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-20T21:38:28.285108+00:00",
     "osv_checked": "2026-10-23",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-104937",
@@ -255182,7 +255979,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-20T21:38:28.284533+00:00",
     "osv_checked": "2026-11-21",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2016-20103",
@@ -255758,7 +256555,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-20T21:38:28.281886+00:00",
     "osv_checked": "2026-11-20",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-101296",
@@ -257168,8 +257965,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 98.7,
-    "epss_score_prev": 0.98527,
+    "risk_score_prev": 98.8,
+    "epss_score_prev": 0.98728,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -260034,7 +260831,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 99.3,
-    "epss_score_prev": 0.99997,
+    "epss_score_prev": 0.99999,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -260377,7 +261174,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 87.7,
-    "epss_score_prev": 0.99863,
+    "epss_score_prev": 0.99801,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -260454,7 +261251,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 95.8,
-    "epss_score_prev": 0.99996,
+    "epss_score_prev": 0.99994,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -261823,7 +262620,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 45.0,
-    "epss_score_prev": 0.02018,
+    "epss_score_prev": 0.02035,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -279939,8 +280736,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 54.0,
-    "epss_score_prev": 0.06048,
+    "risk_score_prev": 54.2,
+    "epss_score_prev": 0.06526,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -294795,8 +295592,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 54.4,
-    "epss_score_prev": 0.05325,
+    "risk_score_prev": 54.3,
+    "epss_score_prev": 0.04957,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -298195,7 +298992,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 92.2,
-    "epss_score_prev": 0.99787,
+    "epss_score_prev": 0.99793,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -311126,7 +311923,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-20T16:55:32.920558+00:00",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2025-53379",
@@ -316327,7 +317124,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-20T16:55:32.904690+00:00",
     "osv_checked": "2026-11-20",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-58068",
@@ -316623,7 +317420,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-20T11:33:21.294592+00:00",
     "osv_checked": "2026-10-23",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-93300",
@@ -316997,7 +317794,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-19T23:40:07.539472+00:00",
     "osv_checked": "2026-10-23",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2025-68560",
@@ -317747,7 +318544,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-19T19:57:54.826593+00:00",
     "osv_checked": "2026-11-23",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-112307",
@@ -318026,7 +318823,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-19T19:57:54.825133+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-20"
   },
   {
@@ -319431,7 +320228,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-18T22:27:16.012585+00:00",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2025-41250",
@@ -320302,7 +321099,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-18T22:27:16.012110+00:00",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2025-58692",
@@ -322332,7 +323129,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-18T22:27:16.007540+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -323560,7 +324357,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-18T22:27:16.005502+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-20"
   },
   {
@@ -323617,7 +324414,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-18T22:27:16.005494+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-20"
   },
   {
@@ -323731,7 +324528,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-18T22:27:16.005476+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-21"
   },
   {
@@ -324017,7 +324814,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-18T22:27:16.005432+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-21"
   },
   {
@@ -326506,7 +327303,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-18T22:27:16.005044+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-21"
   },
   {
@@ -345058,7 +345855,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-16T19:22:14.706054+00:00",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-96940",
@@ -357649,7 +358446,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-15T22:54:36.645457+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2025-12673",
@@ -359621,7 +360418,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-15T16:25:01.978118+00:00",
     "osv_checked": "2026-10-22",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-109413",
@@ -359916,7 +360713,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-15T16:25:01.977443+00:00",
     "affected_cpe_check": "no_cpes:2026-11-21",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-89288",
@@ -361231,8 +362028,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 26.3,
-    "epss_score_prev": 0.00364,
+    "risk_score_prev": 26.6,
+    "epss_score_prev": 0.01122,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -365722,7 +366519,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-14T16:35:47.010707+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-110164",
@@ -366002,7 +366799,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-14T16:35:47.010669+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-110159",
@@ -366562,7 +367359,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-14T16:35:47.010595+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-110151",
@@ -366702,7 +367499,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-14T16:35:47.010576+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-110148",
@@ -367402,7 +368199,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-14T16:35:47.010476+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-110646",
@@ -367464,7 +368261,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-14T16:35:47.010442+00:00",
     "osv_checked": "2026-10-23",
-    "affected_cpe_check": "no_cpes:2026-11-21"
+    "affected_cpe_check": "no_cpes:2026-12-05"
   },
   {
     "cve_id": "CVE-2026-86799",
@@ -384392,7 +385189,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-12T17:24:29.297547+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-19"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-78262",
@@ -384447,7 +385244,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-12T17:24:29.297537+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-19"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-78416",
@@ -384564,7 +385361,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-12T17:24:29.297501+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-19"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-76604",
@@ -384847,7 +385644,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-12T17:24:29.296006+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-21"
   },
   {
@@ -385248,7 +386045,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-12T17:24:29.295880+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-21"
   },
   {
@@ -385362,7 +386159,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-12T17:24:29.295853+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-21"
   },
   {
@@ -388033,7 +388830,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-11T14:39:57.001377+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-21"
   },
   {
@@ -388090,7 +388887,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-11T14:39:57.001371+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-21"
   },
   {
@@ -388147,7 +388944,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-11T14:39:57.001364+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-21"
   },
   {
@@ -388432,7 +389229,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-11T14:39:57.001328+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-21"
   },
   {
@@ -388489,7 +389286,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-11T14:39:57.001313+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-21"
   },
   {
@@ -388546,7 +389343,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-11T14:39:57.001307+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-21"
   },
   {
@@ -388603,7 +389400,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-11T14:39:57.001298+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-21"
   },
   {
@@ -389230,7 +390027,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552997+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-78533",
@@ -389285,7 +390082,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552991+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-78531",
@@ -389340,7 +390137,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552984+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-78529",
@@ -389395,7 +390192,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552978+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-66569",
@@ -389450,7 +390247,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552971+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-66568",
@@ -389505,7 +390302,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552965+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-66567",
@@ -389560,7 +390357,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552958+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-66565",
@@ -389615,7 +390412,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552951+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-66564",
@@ -389670,7 +390467,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552934+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-66563",
@@ -389725,7 +390522,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552927+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-66483",
@@ -389780,7 +390577,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552921+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-66482",
@@ -389835,7 +390632,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552914+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62130",
@@ -389945,7 +390742,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552900+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62124",
@@ -390000,7 +390797,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552893+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62123",
@@ -390055,7 +390852,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552886+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62120",
@@ -390110,7 +390907,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552879+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62090",
@@ -390165,7 +390962,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552873+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62087",
@@ -390220,7 +391017,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552866+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62086",
@@ -390275,7 +391072,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552858+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62077",
@@ -390330,7 +391127,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552852+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62076",
@@ -390385,7 +391182,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552846+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62054",
@@ -390440,7 +391237,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552839+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62053",
@@ -390495,7 +391292,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552830+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62052",
@@ -390550,7 +391347,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552823+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62051",
@@ -390605,7 +391402,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552816+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62050",
@@ -390660,7 +391457,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552808+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62021",
@@ -390770,7 +391567,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552793+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-42719",
@@ -390880,7 +391677,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552779+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-42716",
@@ -390935,7 +391732,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552771+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-81797",
@@ -390992,7 +391789,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-10T23:15:42.552622+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-21"
   },
   {
@@ -395877,7 +396674,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 28.4,
-    "epss_score_prev": 0.00313,
+    "epss_score_prev": 0.00326,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -400077,7 +400874,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-08T15:15:23.578464+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -400134,7 +400931,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-08T15:15:23.578455+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -400362,7 +401159,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-08T15:15:23.577564+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -400856,7 +401653,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 26.3,
-    "epss_score_prev": 0.00347,
+    "epss_score_prev": 0.0036,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -400913,7 +401710,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 26.4,
-    "epss_score_prev": 0.00387,
+    "epss_score_prev": 0.00401,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -401672,7 +402469,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-08T15:15:23.577007+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -402586,7 +403383,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-08T15:15:23.576827+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -402700,7 +403497,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-08T15:15:23.576807+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -402929,7 +403726,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-08T15:15:23.576767+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -403155,7 +403952,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-08T15:15:23.576726+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -403250,8 +404047,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 37.8,
-    "epss_score_prev": 0.10593,
+    "risk_score_prev": 37.9,
+    "epss_score_prev": 0.10765,
     "osv_id": "CVE-2025-55754",
     "osv_fixed_versions": [
       {
@@ -406073,7 +406870,7 @@
     ],
     "source": "nvd",
     "published": "2025-10-31T07:15:38.693",
-    "nvd_last_modified": "2026-10-07T21:10:00.200",
+    "nvd_last_modified": "2026-12-04T17:19:04.197",
     "vuln_status": "Deferred",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
@@ -408810,7 +409607,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-07T21:01:27.336258+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -409039,7 +409836,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-07T21:01:27.336227+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -409210,7 +410007,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-07T21:01:27.336144+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-22"
   },
   {
@@ -411329,7 +412126,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-07T04:28:06.109684+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-106372",
@@ -412887,7 +413684,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-07T04:28:06.109175+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-106238",
@@ -413657,7 +414454,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-07T04:28:06.108876+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-52778",
@@ -416230,7 +417027,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-06T20:48:19.903376+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-106374",
@@ -416440,7 +417237,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-06T20:48:19.903354+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-106357",
@@ -417916,7 +418713,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-06T20:48:19.903198+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-106211",
@@ -417986,7 +418783,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-06T20:48:19.903191+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-106207",
@@ -418336,7 +419133,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-06T20:48:19.903153+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-106193",
@@ -418734,7 +419531,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-06T20:48:19.903046+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-105796",
@@ -418913,7 +419710,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-06T20:48:19.902955+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-101207",
@@ -419272,7 +420069,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-06T14:45:51.812809+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-104747",
@@ -422490,7 +423287,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-03T04:14:58.904222+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "ok"
   },
   {
@@ -423061,7 +423858,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-03T00:15:11.060609+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-103625",
@@ -423975,7 +424772,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-02T16:11:06.317336+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-23"
   },
   {
@@ -424258,7 +425055,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-02T12:14:22.051598+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-23"
   },
   {
@@ -425699,7 +426496,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-02T08:12:47.121928+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-23"
   },
   {
@@ -426766,7 +427563,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-01T20:11:55.349207+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-101888",
@@ -427274,7 +428071,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T16:11:59.507755+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-23"
   },
   {
@@ -427957,7 +428754,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T12:16:33.926076+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-23"
   },
   {
@@ -429424,7 +430221,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622959+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2025-69111",
@@ -429479,7 +430276,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622949+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2025-69122",
@@ -429534,7 +430331,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622939+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2025-69108",
@@ -429589,7 +430386,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622927+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2025-60205",
@@ -429644,7 +430441,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622917+00:00",
     "affected_cpe_check": "no_cpes:2026-12-04",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2025-5804",
@@ -430248,7 +431045,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622746+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-23"
   },
   {
@@ -430303,7 +431100,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622735+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-22"
   },
   {
@@ -430358,7 +431155,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622725+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-22"
   },
   {
@@ -430413,7 +431210,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622714+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-22"
   },
   {
@@ -430468,7 +431265,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622702+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-23"
   },
   {
@@ -430523,7 +431320,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622669+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-22"
   },
   {
@@ -430578,7 +431375,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622639+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-23"
   },
   {
@@ -430633,7 +431430,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622610+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-22"
   },
   {
@@ -430688,7 +431485,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622600+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-22"
   },
   {
@@ -430743,7 +431540,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622590+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-23"
   },
   {
@@ -430798,7 +431595,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622580+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-22"
   },
   {
@@ -430853,7 +431650,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622571+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-22"
   },
   {
@@ -430915,7 +431712,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622560+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-10-22"
   },
   {
@@ -431371,7 +432168,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622103+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-23"
   },
   {
@@ -431428,7 +432225,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622093+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-23"
   },
   {
@@ -431770,7 +432567,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622032+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-23"
   },
   {
@@ -431939,7 +432736,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.622001+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-23"
   },
   {
@@ -432053,7 +432850,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.621981+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-23"
   },
   {
@@ -432339,7 +433136,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.621910+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -432854,7 +433651,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-01T00:17:08.621778+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -433085,7 +433882,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T20:12:32.359138+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-21"
   },
   {
@@ -433140,7 +433937,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T20:12:32.359129+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-24"
   },
   {
@@ -433195,7 +433992,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T20:12:32.359118+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-10-22"
   },
   {
@@ -433250,7 +434047,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T20:12:32.359109+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-10-22"
   },
   {
@@ -433305,7 +434102,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T20:12:32.359102+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-24"
   },
   {
@@ -433360,7 +434157,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T20:12:32.359094+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-21"
   },
   {
@@ -433415,8 +434212,8 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T20:12:32.359087+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
-    "osv_checked": "2026-11-20"
+    "affected_cpe_check": "no_cpes:2026-12-05",
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-59989",
@@ -433478,7 +434275,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T20:12:32.358659+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-10-22"
   },
   {
@@ -435038,8 +435835,8 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075922+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
-    "osv_checked": "2026-11-20"
+    "affected_cpe_check": "no_cpes:2026-12-05",
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-96833",
@@ -435093,7 +435890,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075913+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-23"
   },
   {
@@ -435148,7 +435945,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075903+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-24"
   },
   {
@@ -435203,7 +436000,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075893+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-21"
   },
   {
@@ -435258,7 +436055,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075884+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-24"
   },
   {
@@ -435313,7 +436110,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075875+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-24"
   },
   {
@@ -435368,7 +436165,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075865+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-21"
   },
   {
@@ -435423,7 +436220,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075856+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-21"
   },
   {
@@ -435478,7 +436275,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075846+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-21"
   },
   {
@@ -435533,7 +436330,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075836+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-23"
   },
   {
@@ -435588,7 +436385,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075826+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-24"
   },
   {
@@ -435643,7 +436440,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075815+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-21"
   },
   {
@@ -435698,7 +436495,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075806+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-21"
   },
   {
@@ -435753,7 +436550,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075797+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-24"
   },
   {
@@ -435808,7 +436605,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075787+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-24"
   },
   {
@@ -435863,7 +436660,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075776+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-24"
   },
   {
@@ -436377,7 +437174,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075341+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -436492,7 +437289,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.075146+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-24"
   },
   {
@@ -436889,7 +437686,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T16:13:26.074986+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-20"
   },
   {
@@ -436951,7 +437748,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T12:15:15.117231+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-10-24"
   },
   {
@@ -437308,7 +438105,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-30T00:15:42.865861+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-102328",
@@ -438078,7 +438875,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-30T00:15:42.865742+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-102304",
@@ -438778,7 +439575,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-30T00:15:42.865427+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-95315",
@@ -438988,7 +439785,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-30T00:15:42.865388+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-95299",
@@ -439392,7 +440189,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-30T00:15:42.865179+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-20"
   },
   {
@@ -442023,7 +442820,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-29T20:11:59.226551+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-12-04"
   },
   {
@@ -442306,7 +443103,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-29T16:12:54.982097+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-20"
   },
   {
@@ -442361,7 +443158,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-29T16:12:54.981978+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-21"
   },
   {
@@ -442416,7 +443213,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-29T16:12:54.981969+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-20"
   },
   {
@@ -442529,7 +443326,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-29T12:14:33.731276+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-12-04"
   },
   {
@@ -442755,7 +443552,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-29T00:15:58.154992+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-20"
   },
   {
@@ -443040,7 +443837,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-29T00:15:58.154666+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-10-24"
   },
   {
@@ -443095,7 +443892,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-29T00:15:58.154646+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-10-23"
   },
   {
@@ -444534,7 +445331,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-26T16:11:06.587032+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-10-23"
   },
   {
@@ -444596,7 +445393,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-26T16:11:06.587022+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-10-23"
   },
   {
@@ -444658,7 +445455,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-26T16:11:06.585968+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-10-22"
   },
   {
@@ -444721,7 +445518,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-26T16:11:06.585954+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-10-23"
   },
   {
@@ -444841,7 +445638,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-26T04:11:47.274136+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-10-22"
   },
   {
@@ -444903,7 +445700,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-26T04:11:47.273774+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-10-22"
   },
   {
@@ -444958,7 +445755,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-26T04:11:47.273582+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-21"
   },
   {
@@ -446370,7 +447167,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-26T00:13:34.709854+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-21"
   },
   {
@@ -446425,7 +447222,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-26T00:13:34.709845+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-23"
   },
   {
@@ -446480,7 +447277,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-26T00:13:34.709798+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-22"
   },
   {
@@ -446542,7 +447339,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-26T00:13:34.709783+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-10-23"
   },
   {
@@ -446597,7 +447394,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-26T00:13:34.709499+00:00",
-    "affected_cpe_check": "no_cpes:2026-11-19",
+    "affected_cpe_check": "no_cpes:2026-12-05",
     "osv_checked": "2026-11-22"
   },
   {
@@ -447216,7 +448013,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-26T00:13:34.708927+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-25"
   },
   {
@@ -447387,7 +448184,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-26T00:13:34.708897+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-25"
   },
   {
@@ -451442,7 +452239,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-24T04:12:42.076583+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-25"
   },
   {
@@ -452123,7 +452920,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-23T20:12:18.643360+00:00",
     "affected_cpe_check": "no_cpes:2026-11-19",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-79677",
@@ -452399,7 +453196,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-23T20:12:18.643256+00:00",
     "affected_cpe_check": "no_cpes:2026-11-19",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-75973",
@@ -454718,7 +455515,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-22T08:11:39.372179+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-25"
   },
   {
@@ -454757,7 +455554,7 @@
       "weight_redistributed": false
     },
     "risk_score_prev": 30.9,
-    "epss_score_prev": 0.003,
+    "epss_score_prev": 0.0033,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -455035,7 +455832,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-21T16:11:15.272728+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-25"
   },
   {
@@ -456160,7 +456957,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-19T16:10:36.215453+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-25"
   },
   {
@@ -460730,7 +461527,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-17T16:11:40.211880+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -460787,7 +461584,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-17T16:11:40.211871+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -460844,7 +461641,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-17T16:11:40.211863+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -463316,7 +464113,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-16T08:11:40.288177+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -463373,7 +464170,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-16T08:11:40.288165+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -465629,7 +466426,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-14T16:29:04.085786+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2024-58383",
@@ -466667,7 +467464,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-12T20:10:26.599549+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -466724,7 +467521,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-12T20:10:26.599542+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -467527,7 +468324,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-12T20:10:26.599403+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -468802,7 +469599,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-11T20:10:37.473694+00:00",
     "affected_cpe_check": "no_cpes:2026-11-19",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-62103",
@@ -468857,7 +469654,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-11T20:10:37.473684+00:00",
     "affected_cpe_check": "no_cpes:2026-11-19",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-72710",
@@ -469279,7 +470076,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-11T12:14:10.608385+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -469394,7 +470191,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-11T12:14:10.608364+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -470205,7 +471002,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-10T23:09:04.681966+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -470548,7 +471345,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-10T19:23:04.636794+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-87471",
@@ -473452,7 +474249,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-10T13:21:32.741924+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-87450",
@@ -474562,7 +475359,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-09T20:47:04.512379+00:00",
     "affected_cpe_check": "no_cpes:2026-11-19",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-87570",
@@ -478700,7 +479497,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-09T15:22:38.759181+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-87460",
@@ -488648,7 +489445,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-06T12:14:54.648462+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -488995,7 +489792,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-06T04:12:42.475425+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -493441,7 +494238,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-05T15:02:54.485575+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-84324",
@@ -495385,7 +496182,7 @@
     ],
     "nvd_last_modified": "2026-08-28T17:30:18.587",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-79072",
@@ -495852,7 +496649,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-05T15:02:54.485450+00:00",
     "affected_cpe_check": "no_cpes:2026-11-19",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-20278",
@@ -496141,7 +496938,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-05T15:02:54.485433+00:00",
     "affected_cpe_check": "ok",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-70724",
@@ -497530,7 +498327,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-05T15:02:54.485355+00:00",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -497586,7 +498383,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-05T15:02:54.485273+00:00",
     "affected_cpe_check": "no_cpes:2026-11-19",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-84753",
@@ -497641,7 +498438,7 @@
     "dependabot_url": null,
     "first_seen": "2026-09-05T15:02:54.485269+00:00",
     "affected_cpe_check": "no_cpes:2026-11-19",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-84752",
@@ -498288,7 +499085,7 @@
     ],
     "nvd_last_modified": "2026-09-01T20:48:22.513",
     "affected_cpe_check": "no_cpes:2026-11-19",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-81891",
@@ -498888,7 +499685,7 @@
     ],
     "nvd_last_modified": "2026-08-28T15:09:00.790",
     "affected_cpe_check": "no_cpes:2026-11-20",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-78286",
@@ -498943,7 +499740,7 @@
     ],
     "nvd_last_modified": "2026-08-28T20:19:57.720",
     "affected_cpe_check": "no_cpes:2026-11-20",
-    "osv_checked": "2026-11-20"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-78276",
@@ -499412,7 +500209,7 @@
     ],
     "nvd_last_modified": "2026-08-31T20:12:02.273",
     "affected_cpe_check": "no_cpes:2026-11-20",
-    "osv_checked": "2026-11-19"
+    "osv_checked": "2026-12-05"
   },
   {
     "cve_id": "CVE-2026-72557",
@@ -499915,7 +500712,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-05T15:02:54.485100+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -500773,7 +501570,7 @@
     "vuln_status": "Deferred",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -500944,7 +501741,7 @@
     "vuln_status": "Deferred",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -501802,7 +502599,7 @@
       "CWE-289"
     ],
     "nvd_last_modified": "2026-08-31T20:17:03.380",
-    "osv_checked": "2026-11-19",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -501859,7 +502656,7 @@
       "CWE-269"
     ],
     "nvd_last_modified": "2026-09-01T03:16:48.060",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -502372,7 +503169,7 @@
       "CWE-269"
     ],
     "nvd_last_modified": "2026-08-31T20:14:36.250",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-26"
   },
   {
@@ -502486,7 +503283,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-05T15:02:54.484931+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-27"
   },
   {
@@ -502721,7 +503518,7 @@
       "CWE-347"
     ],
     "nvd_last_modified": "2026-08-28T20:19:54.767",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-27"
   },
   {
@@ -503408,7 +504205,7 @@
       "CWE-266"
     ],
     "nvd_last_modified": "2026-08-28T15:09:00.790",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-27"
   },
   {
@@ -503978,7 +504775,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-09-05T15:02:54.484830+00:00",
-    "osv_checked": "2026-11-20",
+    "osv_checked": "2026-12-05",
     "affected_cpe_check": "no_cpes:2026-11-27"
   },
   {
