@@ -1,5 +1,2142 @@
 [
   {
+    "cve_id": "CVE-2026-151988",
+    "description": "The Essential Addons for Elementor \u2013 Popular Elementor Templates & Widgets plugin for WordPress is vulnerable to time-based SQL Injection via the 'args' parameter in all versions up to, and including, 6.8.12 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The nonce verification gate is rendered ineffective because the plugin publicly dispenses a valid nonce to unauthenticated visitors via its own wp_ajax_nopriv_eael_get_token endpoint and localizes it on every Elementor-built page, meaning no credentials or prior access are required to satisfy the nonce check.",
+    "cvss_score": 7.5,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 43.8,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.5,
+      "cvss_component": 43.8,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-151988",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T05:19:57.290",
+    "nvd_last_modified": "2026-12-23T05:19:57.460",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559536+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-149806",
+    "description": "The Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 3.3.15 via deserialization of untrusted input . This makes it possible for authenticated attackers, with subscriber-level access and above, to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present.",
+    "cvss_score": 7.5,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "HIGH",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-502"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 43.8,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.5,
+      "cvss_component": 43.8,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-149806",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress",
+      "php/php"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T05:19:55.953",
+    "nvd_last_modified": "2026-12-23T05:19:56.127",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559529+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-149718",
+    "description": "The Activity Logs, User Activity Tracking, Multisite Activity Log from PublishPress plugin for WordPress is vulnerable to PHP Object Injection in all versions up to, and including, 3.3.15 via deserialization of untrusted input . This makes it possible for unauthenticated attackers to inject a PHP Object. No known POP chain is present in the vulnerable software, which means this vulnerability has no impact unless another plugin or theme containing a POP chain is installed on the site. If a POP chain is present via an additional plugin or theme installed on the target system, it may allow the attacker to perform actions like delete arbitrary files, retrieve sensitive data, or execute code depending on the POP chain present. The comment_post hook fires unconditionally after comment insertion regardless of moderation status, and the core comment logger is active by default, meaning any site with at least one post open to public comments is reachable without authentication.",
+    "cvss_score": 8.1,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "HIGH",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-502"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 47.2,
+    "risk_score_breakdown": {
+      "cvss_raw": 8.1,
+      "cvss_component": 47.2,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-149718",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress",
+      "php/php"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T05:19:55.737",
+    "nvd_last_modified": "2026-12-23T05:19:55.920",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559521+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-147763",
+    "description": "The GiveWP \u2013 Donation Plugin and Fundraising Platform plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 4.21.1 This is due to the `give_action=preview_email` endpoint reading the target `user_id` directly from the GET parameter in `Give_Email_Notification::preview_email_template_tags()` and passing it to `give_get_reset_password_url()` \u2014 which calls WordPress core's `get_password_reset_key()` for any user the requester names and echoes the resulting `wp-login.php?action=rp&key=...&login=<victim>` URL back in the preview HTML response \u2014 without any ownership or authorization check verifying that the requesting user has rights over the targeted account; `absint()` is applied to the parameter but only coerces it to an integer and does not restrict which user ID may be targeted. This makes it possible for authenticated attackers with GiveWP Manager-level access (the `manage_give_settings` capability) and above to supply an arbitrary `user_id` \u2014 such as `1` for an administrator \u2014 receive a cryptographically valid password reset URL in the response, and use it to set a new password and take over that administrator account. The endpoint is gated by the `manage_give_settings` capability and a `give-preview-email` nonce, but both are freely available to the GiveWP Manager custom role via the Give email settings page; that role intentionally lacks the `edit_users` and `promote_users` capabilities WordPress would normally require to act on another user's account. Successful exploitation gives the attacker control of a distinct, already-privileged administrator account; it does not promote the attacker's original account.",
+    "cvss_score": 8.8,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-269"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 51.3,
+    "risk_score_breakdown": {
+      "cvss_raw": 8.8,
+      "cvss_component": 51.3,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-147763",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T05:19:53.020",
+    "nvd_last_modified": "2026-12-23T05:19:53.193",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559513+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-147759",
+    "description": "The Post to Google My Business (Google Business Profile) plugin for WordPress is vulnerable to Missing Authorization in versions up to, and including, 3.6.4 This is due to the process_bulk_action() function in the SubPostListAjaxSubscriber class not restricting deletions to subposts the user is authorized to delete \u2014 the handler's verify_request() gate only confirms the user can edit some attacker-supplied parent_id, but the loop then force-deletes every ID in post_ids[] without checking that each targeted subpost's post_parent matches that parent_id or that the user otherwise owns the subpost. This makes it possible for authenticated attackers, with contributor-level access and above, to delete arbitrary mbp-google-subposts records, including those belonging to administrators and other higher-privileged users.",
+    "cvss_score": 8.1,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-862"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 47.2,
+    "risk_score_breakdown": {
+      "cvss_raw": 8.1,
+      "cvss_component": 47.2,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-147759",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T05:19:52.810",
+    "nvd_last_modified": "2026-12-23T05:19:52.977",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559507+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-147727",
+    "description": "The Modula Image Gallery \u2013 Photo Grid & Video Gallery plugin for WordPress is vulnerable to unauthorized file deletion in all versions up to, and including, 3.0.22 The vulnerability exists because the `maybe_delete_folder_import_source()` function's authorization gate \u2014 `Modula_Folder_Import_Path::authorize_import()` \u2014 fails to perform any ownership check on the user-supplied `file` parameter when the path resolves to NULL (an \"orphan\"), returning `true` unconditionally; this occurs because Modula crop derivatives recorded in `image_meta.resized_images` and image-optimizer derivatives such as `.webp` siblings are absent from the attachment catalog built by `resolve_folder_import_attachment()`, causing them to always resolve as orphans. This makes it possible for authenticated attackers with Author-level access and above to delete valid-image files under `wp-content/uploads` that belong to other users \u2014 specifically Modula crop derivatives and optimizer derivative files whose URLs are publicly advertised in srcset output \u2014 causing cross-user integrity and availability loss of site imagery. Exploitation requires the attacker to own or convert a gallery to Beta status to satisfy the `is_beta_gallery` permission callback on the `/modula/v2/gallery/{id}/upload/import-media-file` REST endpoint; files outside `wp-content/uploads`, including `wp-config.php`, and non-image files cannot be deleted due to the realpath confinement and `media_handle_sideload` image-validation check.",
+    "cvss_score": 8.1,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-22"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 47.2,
+    "risk_score_breakdown": {
+      "cvss_raw": 8.1,
+      "cvss_component": 47.2,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-147727",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T05:19:52.587",
+    "nvd_last_modified": "2026-12-23T05:19:52.770",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559500+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-147384",
+    "description": "The ElementsKit Elementor Addons \u2013 Advanced Widgets & Templates Addons for Elementor plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'your-message (or any CF7 field reflected on validation failure)' parameter in all versions up to, and including, 4.4.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit abuses an mXSS pattern in which shortcodes smuggled through the CF7 textarea field are re-executed by do_shortcode() on cache retrieval; a nested [contact-form-7] shortcode breaks out of the enclosing textarea and a [video] shortcode emits an entity-encoded onerror handler that MediaElement decodes via innerHTML, triggering script execution for every visitor served the poisoned cache entry for up to 24 hours.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-147384",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T05:19:52.383",
+    "nvd_last_modified": "2026-12-23T05:19:52.553",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559492+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-146734",
+    "description": "The VikRentCar Car Rental Management System plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'docsupload[files]' parameter in all versions up to, and including, 1.4.12 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The only server-side guard on the submitted value is a strpos() check requiring it to begin with 'http', which an attribute-breakout payload trivially satisfies; exploitation requires only a valid sid+ts booking confirmation pair obtainable through the normal checkout workflow.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-146734",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T05:19:52.147",
+    "nvd_last_modified": "2026-12-23T05:19:52.337",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559484+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-144347",
+    "description": "The Translate and boost SEO \u2013 Automatic AI translation \u2013 wpLingua plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'wplng_translation_original (post meta)' parameter in all versions up to, and including, 3.3.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is introduced by an unauthenticated visitor \u2014 for example, by submitting a comment on a translated URL \u2014 which causes the comment text to be stored verbatim as wplng_translation_original post meta; execution is deferred until an administrator opens the translation editor modal for that entry.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-144347",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T05:19:51.367",
+    "nvd_last_modified": "2026-12-23T05:19:51.680",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559476+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-142460",
+    "description": "The VikRentItems Flexible Rental Management System plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'optionals[]' parameter in all versions up to, and including, 1.2.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The exploit is fully unauthenticated because the required session token and viktoken are freely obtainable by any visitor walking through the public booking flow; no further interaction beyond an administrator viewing the injected order is needed to trigger execution.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-142460",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T05:19:48.693",
+    "nvd_last_modified": "2026-12-23T05:19:48.863",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559469+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-141541",
+    "description": "The ProfilePress \u2013 Paid Membership, Online Courses (LMS), Ecommerce, User Registration & Login Form, User Profile & Restrict Content plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ppress_billing_address' parameter in all versions up to, and including, 4.18.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Execution of the stored payload requires an administrator to open the auto-created customer entry under ProfilePress > Customers, which is part of the normal order-review workflow.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-141541",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T05:19:48.353",
+    "nvd_last_modified": "2026-12-23T05:19:48.617",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559463+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-126718",
+    "description": "The Tablesome Table \u2013 Contact Form DB \u2013 WPForms, CF7, Gravity, Forminator, Fluent plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 1.3.0 This is due to the WP_User_Creation workflow action retrieving the role value directly from the attacker-controlled `wpforms[fields][<role_field_id>]` POST parameter and validating it only with `get_role()` \u2014 which merely confirms the role name exists on the site rather than restricting it to safe self-registration roles \u2014 before passing it to `wp_insert_user()`, with no `current_user_can()` check anywhere in the chain because the action is triggered from the public WPForms frontend submission hook `wpforms_process_entry_save`. This makes it possible for unauthenticated attackers to register a new account bearing the Administrator role, granting full site control including the `manage_options`, `edit_users`, `install_plugins`, and `unfiltered_html` capabilities. Exploitation requires a site administrator to have configured a Tablesome workflow with an 'Add New WP User' action where the role property mapping uses `source_type='trigger_source'` pointing to a field on a publicly accessible WPForms form. Successful exploitation causes the attacker's own account to receive the complete Administrator role.",
+    "cvss_score": 8.1,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "HIGH",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-269"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 47.2,
+    "risk_score_breakdown": {
+      "cvss_raw": 8.1,
+      "cvss_component": 47.2,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-126718",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T05:19:45.470",
+    "nvd_last_modified": "2026-12-23T05:19:45.670",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559455+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-109451",
+    "description": "The WP EasyCart: Shopping Cart and eCommerce Store plugin for WordPress is vulnerable to Privilege Escalation in all versions up to, and including, 6.0.9 via the `ecv2_role_assign`, `ecv2_role_toggle_access`, and `ecv2_role_save` AJAX endpoints. This is due to the role-editor handlers authorizing solely on the plugin-defined `wpec_users` capability \u2014 without replicating the `admin_access` guard that the sibling user editor enforces in `wp_easycart_admin_user_table.php` \u2014 making `manage_options` or any equivalent administrative check entirely absent from these mutation paths. This makes it possible for authenticated attackers with WP EasyCart Store Manager-level access (a plugin-defined custom role that holds `wpec_users` but explicitly not `manage_options`) and above to escalate their privileges to EasyCart administrator by using `ecv2_role_assign` to move any user account into the built-in admin role (`role_id=1`, `admin_access=1`), or by using `ecv2_role_toggle_access` / `ecv2_role_save` to flip `admin_access` on any existing role. Exploitation is trivial for any Store Manager: the Users \u25b8 Roles screen is reachable with the `wpec_users` capability, and the required `wp-easycart-rolev2` nonce is emitted directly in the page HTML, meaning a single crafted POST request to `ecv2_role_assign` is sufficient to complete the escalation.",
+    "cvss_score": 8.8,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-269"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 51.3,
+    "risk_score_breakdown": {
+      "cvss_raw": 8.8,
+      "cvss_component": 51.3,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-109451",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T05:19:42.300",
+    "nvd_last_modified": "2026-12-23T05:19:42.823",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559446+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-97021",
+    "description": "The Pods \u2013 Custom Content Types and Fields plugin for WordPress is vulnerable to time-based SQL Injection via the 'author_id' parameter in all versions up to, and including, 3.3.9.2 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. This is only exploitable when an administrator has configured a relationship field with a pick_where fragment containing a {@get.author_id} magic tag and that field is rendered on a public Pods form, which causes the required nonce to be emitted to unauthenticated visitors.",
+    "cvss_score": 7.5,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 43.8,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.5,
+      "cvss_component": 43.8,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-97021",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:58.820",
+    "nvd_last_modified": "2026-12-23T04:17:59.010",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559439+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-96569",
+    "description": "The Pods \u2013 Custom Content Types and Fields plugin for WordPress is vulnerable to Stored Cross-Site Scripting via Comment Meta via Pods 'Code' Field in all versions up to, and including, 3.3.9.2 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. A comment must be approved before the injected payload is rendered on the front-end, but because WordPress comment moderation reviews only comment_content and not the separate Pods meta field, a moderator approving the comment does not see or neutralize the payload.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-96569",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:58.537",
+    "nvd_last_modified": "2026-12-23T04:17:58.770",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559431+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-151991",
+    "description": "The eCommerce Product Catalog plugin for WordPress is vulnerable to generic SQL Injection via the 'query_vars' parameter in all versions up to, and including, 3.7.0 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. The nonce checks present in the handler do not function as an authorization boundary because both required nonces are localized into the ic_ajax JavaScript object and printed to every unauthenticated visitor of a public catalog page via wp_localize_script.",
+    "cvss_score": 7.5,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 43.8,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.5,
+      "cvss_component": 43.8,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-151991",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:56.623",
+    "nvd_last_modified": "2026-12-23T04:17:56.817",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559423+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-151963",
+    "description": "The Event Booking Manager for WooCommerce \u2013 Sell Tickets, Event Registration, RSVP & Event Calendar plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'mep_event_location_cart' parameter in all versions up to, and including, 5.7.18 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is normalized into a real HTML element by wp_kses_post() on render, which then triggers WordPress core's tagBox.init() via a forged id=\"tagsdiv-post_tag\" attribute, executing attacker-controlled JavaScript.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-151963",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:56.010",
+    "nvd_last_modified": "2026-12-23T04:17:56.580",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559416+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-151676",
+    "description": "The Events Manager \u2013 Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'content' parameter in all versions up to, and including, 7.10.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires the dbem_events_anonymous_submissions option to be enabled with a Guest Default User configured with the edit_events capability, allowing unauthenticated visitors to submit events that are stored as pending and later viewed by administrators or other site users.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-151676",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:55.583",
+    "nvd_last_modified": "2026-12-23T04:17:55.770",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559408+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-149925",
+    "description": "The GeoDirectory \u2013 WP Business Directory Plugin and Classified Listings Directory plugin for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'post_content' parameter in all versions up to, and including, 2.8.211 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The malicious payload is only triggered when the carousel indicators branch executes, which requires the listing to contain at least two .col children with a data-with-items value of 1; this condition is easily satisfied by an attacker crafting the listing description, and the payload fires automatically for any user \u2014 including an administrator reviewing the default-pending listing \u2014 who views the affected listing page.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-149925",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:55.370",
+    "nvd_last_modified": "2026-12-23T04:17:55.540",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559399+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-149704",
+    "description": "The Easy PayPal Events & Tickets plugin for WordPress is vulnerable to Cross-Site Request Forgery in all versions up to, and including, 1.4.3. This is due to missing or incorrect nonce validation on the wpeevent_plugin_orders function. This makes it possible for unauthenticated attackers to permanently force-delete any post, page, or order by supplying an arbitrary post ID via a forged request via a forged request granted they can trick a site administrator into performing an action such as clicking on a link.",
+    "cvss_score": 8.1,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED"
+    },
+    "cwe_ids": [
+      "CWE-352"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 47.2,
+    "risk_score_breakdown": {
+      "cvss_raw": 8.1,
+      "cvss_component": 47.2,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-149704",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:55.180",
+    "nvd_last_modified": "2026-12-23T04:17:55.337",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559391+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-147790",
+    "description": "The Essential Addons for Elementor \u2013 Popular Elementor Templates & Widgets plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'cart_item_data[i][name]' parameter in all versions up to, and including, 6.8.12 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The nonce required to reach the vulnerable handler is freely obtainable by unauthenticated users via the plugin's own wp_ajax_nopriv_eael_get_token endpoint, and the payload is persisted as an order item meta_key upon guest checkout, with downstream wp_kses_post() output insufficient to neutralize it due to an allowed-tag/allowed-attribute bypass using the WordPress core post.js script gadget.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-147790",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:54.773",
+    "nvd_last_modified": "2026-12-23T04:17:54.947",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559384+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-141427",
+    "description": "The Gift Wrapper for WooCommerce plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'note' parameter in all versions up to, and including, 6.32 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-141427",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:53.997",
+    "nvd_last_modified": "2026-12-23T04:17:54.153",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559377+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-141369",
+    "description": "The Dr. Flex plugin for WordPress is vulnerable to generic SQL Injection via the 'URL path (WP_REST_Request::get_route())' parameter in all versions up to, and including, 2.0.3 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. Because the vulnerable callback is attached to the global rest_pre_serve_request filter rather than scoped to the plugin's own drflex/v1 namespace, crafted payloads in REST routes from any registered namespace trigger the injection.",
+    "cvss_score": 7.5,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 43.8,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.5,
+      "cvss_component": 43.8,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-141369",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:53.803",
+    "nvd_last_modified": "2026-12-23T04:17:53.963",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559370+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-141366",
+    "description": "The Dokan: AI Powered WooCommerce Multivendor Marketplace Solution \u2013 Build Your Own Amazon, eBay, Etsy plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'customer_note' parameter in all versions up to, and including, 5.3.8 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is delivered via a guest checkout through the WooCommerce Store API (POST /wp-json/wc/store/v1/checkout) with no authentication required, and execution is triggered by any mouse movement over the full-viewport anchor injected into the order-details view.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-141366",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:53.603",
+    "nvd_last_modified": "2026-12-23T04:17:53.770",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559362+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-136948",
+    "description": "The Texty \u2013 SMS Notification for WordPress, WooCommerce, Dokan and more plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'billing_address.first_name' parameter in all versions up to, and including, 2.2.0 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires that an administrator has pre-enabled the Texty 'Customer \u2013 When Order Status is Processing' notification (disabled by default), and that a site administrator or shop manager subsequently opens the affected order's edit screen to trigger execution.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-136948",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:53.153",
+    "nvd_last_modified": "2026-12-23T04:17:53.317",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559355+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-136940",
+    "description": "The Newsletters plugin for WordPress is vulnerable to time-based SQL Injection via the 'fieldsconditions' parameter in all versions up to, and including, 4.18.3 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database.",
+    "cvss_score": 7.5,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 43.8,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.5,
+      "cvss_component": 43.8,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-136940",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:52.963",
+    "nvd_last_modified": "2026-12-23T04:17:53.120",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559348+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-136602",
+    "description": "The GEO Plugin by Squirrly SEO plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 14.2.17 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires both the sq_auto_links and sq_external_blank plugin options to be enabled, and the comment must either pass moderator approval or be submitted by an author with a previously approved comment.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-136602",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:52.773",
+    "nvd_last_modified": "2026-12-23T04:17:52.930",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559341+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-133328",
+    "description": "The WP QuickLaTeX plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 3.8.10 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. An unauthenticated attacker need only have one comment approved to enable auto-approval of subsequent malicious comments site-wide.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-133328",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:52.020",
+    "nvd_last_modified": "2026-12-23T04:17:52.177",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559334+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-131839",
+    "description": "The WP EasyCart: Shopping Cart and eCommerce Store plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'ec_newsletter_name' parameter in all versions up to, and including, 6.0.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload is stored via a single unauthenticated POST to any front-end URL and fires when an administrator clicks the subscriber's email or Edit row action in the Subscribers admin table, requiring no further interaction from the attacker.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-131839",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:51.447",
+    "nvd_last_modified": "2026-12-23T04:17:51.610",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559326+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-129324",
+    "description": "The OceanWP theme for WordPress is vulnerable to Stored DOM-Based Cross-Site Scripting via the 'post_content (a.mfp-inline / a[data-mfp-src])' parameter in all versions up to, and including, 4.2.9 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The injected script executes only when a visitor clicks the crafted image link to trigger the lightbox; when the clicking user is an authenticated Administrator, the demonstrated exploit chain achieves full Administrator account takeover. Exploitation by unauthenticated attackers requires that wP User Frontend (or an equivalent frontend-submission plugin) installed and configured with Post Permission = Guest Post on a form embedded in a public page. On a default installation, where that is not configured, the vulnerability requires attackers with contributor-level access and above.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-129324",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:51.047",
+    "nvd_last_modified": "2026-12-23T04:17:51.210",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559318+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-128103",
+    "description": "The Newsletters plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'firstname' parameter in all versions up to, and including, 4.18.3 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The payload stored in the firstname subscriber field is injected into the newsletter buffer after wp_kses_post filtering occurs, and htmlspecialchars_decode() subsequently undoes any residual entity encoding, ensuring the unescaped script reaches the final echo when any visitor \u2014 including an administrator \u2014 opens the online newsletter view link.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-128103",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:50.853",
+    "nvd_last_modified": "2026-12-23T04:17:51.017",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559311+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-118069",
+    "description": "The Schema & Structured Data for WP & AMP plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'saswp_review_text' parameter in all versions up to, and including, 1.71.1 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful execution requires an administrator to approve the pending submitted review and the site to be configured with a Reviews Collection using a 'Before/After Content' display rule \u2014 both the plugin's intended operating configuration for user-submitted reviews.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-118069",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:50.650",
+    "nvd_last_modified": "2026-12-23T04:17:50.817",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559303+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-115511",
+    "description": "The Pods \u2013 Custom Content Types and Fields plugin for WordPress is vulnerable to generic SQL Injection via the '_pods_id[sql]' parameter in all versions up to, and including, 3.3.9.2 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation on the existing SQL query. This makes it possible for unauthenticated attackers to append additional SQL queries into already existing queries that can be used to extract sensitive information from the database. This is possible because the AJAX dispatcher treats process_form as having custom_nonce=true with no priv entry, causing both the login/nonce gate and the capability gate to be bypassed entirely before attacker-supplied SQL reaches execution, with the handler's own nonce checks running only after the query has already completed.",
+    "cvss_score": 7.5,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-89"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 43.8,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.5,
+      "cvss_component": 43.8,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-115511",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T04:17:50.443",
+    "nvd_last_modified": "2026-12-23T04:17:50.623",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559266+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-151954",
+    "description": "The Subscriptions for WooCommerce \u2013 Membership & Recurring Billing plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'payload (inputs.<text_element_id>)' parameter in all versions up to, and including, 2.1.4 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. The nonce required to reach the vulnerable endpoint is embedded in every public subscription box product page, making it trivially obtainable by any unauthenticated visitor without any prior account or privilege.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-151954",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T03:18:20.227",
+    "nvd_last_modified": "2026-12-23T03:18:20.387",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559258+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-144396",
+    "description": "The Breeze Cache plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 2.6.7 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Successful exploitation requires the \"Cross-origin Safe Links\" feature to be enabled (disabled by default) and the attacker's comment to pass moderation, though WordPress auto-approves subsequent comments from an author with a previously approved comment.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-144396",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T03:18:19.637",
+    "nvd_last_modified": "2026-12-23T03:18:19.793",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559250+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-144256",
+    "description": "The AMP for WP \u2013 Accelerated Mobile Pages plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 1.1.23 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. Exploitation requires the plugin's 'Convert AMP to WP theme (Beta)' option to be enabled (disabled by default) and the malicious comment to be approved past moderation.",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-144256",
+    "osv_fixed_versions": [
+      {
+        "package": null,
+        "ecosystem": null,
+        "fixed": "0f56068abfccf3ed81493d2c898c06f110487823",
+        "repo": "https://github.com/ahmedkaludi/accelerated-mobile-pages"
+      }
+    ],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T03:18:19.227",
+    "nvd_last_modified": "2026-12-23T03:18:19.393",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559242+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-126702",
+    "description": "The Advanced Spoiler plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment (shortcode `show` attribute inside the comment body)' parameter in all versions up to, and including, 2.02 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbitrary web scripts in pages that will execute whenever a user accesses an injected page. This requires the plugin's \"Simple\" mode to be enabled, as the vulnerable onclick interpolation path in _replace() is only active in that mode; the default mode is \"jquery\".",
+    "cvss_score": 7.2,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-79"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 42.0,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.2,
+      "cvss_component": 42.0,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-126702",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T03:18:18.770",
+    "nvd_last_modified": "2026-12-23T03:18:18.933",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559234+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
+    "cve_id": "CVE-2026-118520",
+    "description": "The Bookster \u2013 Appointment Booking Management System plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 3.3.0 via the '<any JSON key with sanitize_callback>' parameter parameter. This is due to missing allow-list validation of the attacker-supplied sanitize_callback key in QueryBuilder::sanitize_value() before passing it to call_user_func_array(). This makes it possible for authenticated attackers, with subscriber-level access and above, to execute code on the server. A subscriber-level user can satisfy the ownership precondition by first creating their own Bookster customer record via POST /wp-json/bookster/v1/as-customer/profile, after which no additional configuration or interaction is required.",
+    "cvss_score": 8.8,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-434"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 51.3,
+    "risk_score_breakdown": {
+      "cvss_raw": 8.8,
+      "cvss_component": 51.3,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-118520",
+    "osv_fixed_versions": [],
+    "affected": [
+      "wordpress/wordpress"
+    ],
+    "matched_keywords": [
+      "wordpress"
+    ],
+    "source": "nvd",
+    "published": "2026-12-23T03:18:18.357",
+    "nvd_last_modified": "2026-12-23T03:18:18.540",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-23T05:58:37.559225+00:00",
+    "osv_checked": "2026-12-23"
+  },
+  {
     "cve_id": "CVE-2026-152139",
     "description": "Improper verification of cryptographic signature vulnerability in Apache Syncope.\n\n\n\nApache Syncope's MSEntraJWTSSOProvider resolves a JWT to the configured internal user even when the token's audience does not include the configured Microsoft Entra application ID or when its iat, nbf, or exp claims are missing or outside the permitted validity period. An attacker possessing a valid Microsoft Entra token issued for another application in the same tenant can authenticate to Syncope as the configured user, access or modify their own account resources, and exercise any delegated entitlements.\nThis issue affects Apache Syncope: from 3.0.0-M0 through 3.0.16, from 4.0.0-M0 through 4.0.9, from 4.1.0-M0 through 4.1.4.\n\n\n\nUsers are recommended to upgrade to versions 4.1.5 / 4.2.0, which fix the issue.",
     "cvss_score": 9.1,
@@ -34,8 +2171,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 31.9,
+    "epss_score_prev": 0.00205,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [],
@@ -89,8 +2226,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 27.1,
+    "epss_score_prev": 0.00476,
     "osv_id": "CVE-2026-156287",
     "osv_fixed_versions": [
       {
@@ -150,7 +2287,7 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": null,
+    "risk_score_prev": 58.3,
     "epss_score_prev": null,
     "osv_id": "CVE-2026-102659",
     "osv_fixed_versions": [
@@ -211,7 +2348,7 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": null,
+    "risk_score_prev": 51.3,
     "epss_score_prev": null,
     "osv_id": null,
     "osv_fixed_versions": [],
@@ -265,7 +2402,7 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": null,
+    "risk_score_prev": 51.3,
     "epss_score_prev": null,
     "osv_id": null,
     "osv_fixed_versions": [],
@@ -319,7 +2456,7 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": null,
+    "risk_score_prev": 58.3,
     "epss_score_prev": null,
     "osv_id": "CVE-2026-102738",
     "osv_fixed_versions": [
@@ -542,7 +2679,7 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 24.6,
+    "risk_score_prev": 49.6,
     "epss_score_prev": 0.00355,
     "osv_id": null,
     "osv_fixed_versions": [],
@@ -5805,7 +7942,8 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-18T20:33:29.874790+00:00",
-    "osv_checked": "2026-12-18"
+    "osv_checked": "2026-12-18",
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-132058",
@@ -6441,7 +8579,7 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 33.2,
+    "risk_score_prev": 58.2,
     "epss_score_prev": 0.01582,
     "osv_id": null,
     "osv_fixed_versions": [],
@@ -27012,7 +29150,7 @@
     "matched_keywords": [],
     "source": "nvd",
     "published": "2026-12-15T18:17:55.527",
-    "nvd_last_modified": "2026-12-21T18:19:51.517",
+    "nvd_last_modified": "2026-12-23T01:18:04.730",
     "vuln_status": "Awaiting Analysis",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
@@ -65256,7 +67394,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T18:12:04.601953+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-144435",
@@ -65308,7 +67446,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T18:12:04.601944+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-142748",
@@ -65360,7 +67498,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T18:12:04.601930+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-131530",
@@ -65412,7 +67550,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T18:12:04.601914+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-125459",
@@ -65822,7 +67960,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380630+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-126522",
@@ -65876,7 +68014,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380619+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-125590",
@@ -65930,7 +68068,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380609+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-134144",
@@ -65984,7 +68122,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380597+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-134143",
@@ -66038,7 +68176,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380540+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122195",
@@ -66146,7 +68284,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380499+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-81173",
@@ -66391,7 +68529,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380422+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-136805",
@@ -66445,7 +68583,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380407+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-135332",
@@ -66513,7 +68651,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380233+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-125568",
@@ -66567,7 +68705,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380216+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-139920",
@@ -66621,7 +68759,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380155+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122783",
@@ -66689,7 +68827,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380144+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-131664",
@@ -66743,7 +68881,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380099+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-128173",
@@ -66797,7 +68935,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380089+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-139917",
@@ -66959,7 +69097,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380033+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-132575",
@@ -67013,7 +69151,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380022+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-132573",
@@ -67067,7 +69205,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380012+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-132572",
@@ -67121,7 +69259,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.380002+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-132569",
@@ -67175,7 +69313,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379992+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-118158",
@@ -67229,7 +69367,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379981+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-118155",
@@ -67283,7 +69421,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379969+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-125527",
@@ -67376,7 +69514,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379871+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122840",
@@ -67564,7 +69702,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379851+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122739",
@@ -67751,7 +69889,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379828+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-145330",
@@ -67805,7 +69943,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379818+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-144372",
@@ -67991,7 +70129,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379796+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-144370",
@@ -68177,7 +70315,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379777+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-144368",
@@ -68270,7 +70408,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379767+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-144367",
@@ -68417,7 +70555,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379748+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-129199",
@@ -68618,7 +70756,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379715+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-128282",
@@ -68711,7 +70849,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379705+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-128280",
@@ -69300,7 +71438,7 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 26.3,
+    "risk_score_prev": 28.8,
     "epss_score_prev": 0.00282,
     "osv_id": null,
     "osv_fixed_versions": [],
@@ -69356,7 +71494,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379609+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-125601",
@@ -69635,7 +71773,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379577+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122767",
@@ -69728,7 +71866,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379566+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122677",
@@ -69821,7 +71959,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379554+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122278",
@@ -70007,7 +72145,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379534+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122275",
@@ -70100,7 +72238,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379518+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122272",
@@ -70380,7 +72518,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379484+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122216",
@@ -70938,7 +73076,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379420+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122200",
@@ -71124,7 +73262,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379399+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-118284",
@@ -71232,7 +73370,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379375+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-118121",
@@ -71433,7 +73571,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379338+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-116709",
@@ -71541,7 +73679,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379317+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-128303",
@@ -71715,7 +73853,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379297+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-131676",
@@ -71769,7 +73907,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379287+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-127984",
@@ -71823,7 +73961,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379276+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122612",
@@ -71916,7 +74054,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379266+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122273",
@@ -72102,7 +74240,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379241+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122208",
@@ -72177,7 +74315,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379230+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-132566",
@@ -72231,7 +74369,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379165+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-145283",
@@ -72432,7 +74570,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379131+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-135308",
@@ -72486,7 +74624,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.379118+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-128000",
@@ -73447,7 +75585,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.378991+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122897",
@@ -73634,7 +75772,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.378971+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122756",
@@ -73821,7 +75959,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.378951+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122704",
@@ -74100,7 +76238,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.378910+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122528",
@@ -74287,7 +76425,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.378890+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-125595",
@@ -74324,7 +76462,7 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 24.6,
+    "risk_score_prev": 27.4,
     "epss_score_prev": 0.00307,
     "osv_id": null,
     "osv_fixed_versions": [],
@@ -74380,7 +76518,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.378880+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-125526",
@@ -74566,7 +76704,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.378856+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-122745",
@@ -74878,8 +77016,15 @@
     },
     "risk_score_prev": 31.2,
     "epss_score_prev": 0.01014,
-    "osv_id": null,
-    "osv_fixed_versions": [],
+    "osv_id": "CVE-2026-133741",
+    "osv_fixed_versions": [
+      {
+        "package": null,
+        "ecosystem": null,
+        "fixed": "71067f24d15fb567b00af4dedba5b6a626d2051b",
+        "repo": "https://github.com/apache/ofbiz-framework"
+      }
+    ],
     "affected": [
       "apache/tomcat"
     ],
@@ -74907,7 +77052,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377224+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -74979,7 +77124,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377211+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -75043,7 +77188,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377201+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -75107,7 +77252,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377172+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -75171,7 +77316,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377163+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -75235,7 +77380,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377153+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -75299,7 +77444,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377142+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -75363,7 +77508,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377131+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -75435,7 +77580,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377121+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -75499,7 +77644,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377109+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -75563,7 +77708,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377100+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -75627,7 +77772,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377090+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -75691,7 +77836,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377080+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -75755,7 +77900,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377070+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -75819,7 +77964,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377060+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -75883,7 +78028,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377049+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -75947,7 +78092,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377040+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -76011,7 +78156,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377030+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -76075,7 +78220,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377021+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -76147,7 +78292,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377011+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -76212,7 +78357,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.377002+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -76285,7 +78430,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376992+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -76349,7 +78494,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376983+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -76413,7 +78558,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376973+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -76485,7 +78630,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376961+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -76557,7 +78702,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376950+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -76621,7 +78766,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376939+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -76693,7 +78838,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376929+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -76757,7 +78902,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376917+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -76829,7 +78974,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376907+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -76893,7 +79038,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376898+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -76957,7 +79102,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376888+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -77029,7 +79174,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376878+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -77093,7 +79238,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376866+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -77157,7 +79302,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376856+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -77221,7 +79366,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376846+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -77293,7 +79438,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376835+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -77366,7 +79511,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376825+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -77430,7 +79575,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376813+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -77494,7 +79639,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376804+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -77558,7 +79703,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376795+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -77622,7 +79767,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376785+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -77686,7 +79831,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376773+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -77750,7 +79895,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376763+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -77822,7 +79967,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376753+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -77886,7 +80031,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376743+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -77958,7 +80103,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376732+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -78022,7 +80167,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376723+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -78094,7 +80239,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376713+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -78166,7 +80311,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376703+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -78238,7 +80383,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376693+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -78374,7 +80519,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376672+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -78446,7 +80591,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376663+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -78518,7 +80663,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376653+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -78590,7 +80735,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376643+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -78718,7 +80863,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376623+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -78790,7 +80935,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376611+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -78854,7 +80999,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376602+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -78926,7 +81071,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376591+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -78998,7 +81143,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376581+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -79070,7 +81215,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376572+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -79142,7 +81287,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376562+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -79214,7 +81359,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376553+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -79286,7 +81431,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376542+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -79358,7 +81503,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376532+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -79430,7 +81575,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376522+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -79502,7 +81647,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376511+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -79574,7 +81719,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376501+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -79646,7 +81791,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376492+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -79710,7 +81855,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376482+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -79782,7 +81927,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376470+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -79854,7 +81999,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376460+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -80053,7 +82198,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376431+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -80125,7 +82270,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376418+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -80189,7 +82334,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376408+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -80261,7 +82406,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376397+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -80333,7 +82478,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376385+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -80397,7 +82542,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376317+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -80461,7 +82606,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376308+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -80525,7 +82670,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376298+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -80661,7 +82806,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376274+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -80733,7 +82878,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376264+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -80797,7 +82942,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376252+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -80862,7 +83007,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376242+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -80926,7 +83071,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376232+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -80998,7 +83143,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376222+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -81142,7 +83287,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376201+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -81206,7 +83351,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376178+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -81270,7 +83415,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376166+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -81334,7 +83479,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376155+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -81406,7 +83551,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376146+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -81470,7 +83615,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376137+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -81542,7 +83687,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376126+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -81614,7 +83759,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376116+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -81750,7 +83895,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376096+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -81823,7 +83968,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376087+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -81895,7 +84040,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376072+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -81967,7 +84112,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376058+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -82039,7 +84184,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376048+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-17"
   },
   {
@@ -82103,7 +84248,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376038+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -82175,7 +84320,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376027+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -82239,7 +84384,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376018+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -82311,7 +84456,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.376006+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -82383,7 +84528,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375996+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -82447,7 +84592,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375984+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -82519,7 +84664,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375974+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -82663,7 +84808,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375952+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -82735,7 +84880,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375941+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -82807,7 +84952,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375931+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -82879,7 +85024,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375916+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -82951,7 +85096,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375906+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -83023,7 +85168,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375896+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -83095,7 +85240,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375886+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -83159,7 +85304,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375875+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -83507,7 +85652,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375823+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -83578,7 +85723,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375812+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -83650,7 +85795,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375801+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -83785,7 +85930,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375779+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -83913,7 +86058,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375758+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -84049,7 +86194,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375737+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -84120,7 +86265,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375726+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -84248,7 +86393,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375701+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -84312,7 +86457,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375689+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -84376,7 +86521,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375679+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -84440,7 +86585,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375669+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -84511,7 +86656,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375659+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -84575,7 +86720,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375648+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -84639,7 +86784,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375635+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -84710,7 +86855,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375625+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -84781,7 +86926,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375614+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -84852,7 +86997,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375603+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -84923,7 +87068,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375593+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -84987,7 +87132,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375582+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -85058,7 +87203,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375572+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -85122,7 +87267,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375561+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -85193,7 +87338,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375552+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -85257,7 +87402,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375541+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -85322,7 +87467,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375532+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -85386,7 +87531,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375522+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -85450,7 +87595,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375511+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -85514,7 +87659,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375500+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -85578,7 +87723,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375489+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -85642,7 +87787,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375477+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -85706,7 +87851,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375466+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -85771,7 +87916,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375456+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -85835,7 +87980,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375445+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -85970,7 +88115,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375423+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -86098,7 +88243,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375401+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -86162,7 +88307,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375386+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -86297,7 +88442,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375366+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -86368,7 +88513,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375355+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -86439,7 +88584,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375345+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -86504,7 +88649,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375335+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -86575,7 +88720,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375325+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -86646,7 +88791,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375313+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -86717,7 +88862,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375303+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -86852,7 +88997,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375277+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -86916,7 +89061,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375265+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -86988,7 +89133,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375254+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -87060,7 +89205,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375243+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -87196,7 +89341,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375211+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -87267,7 +89412,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375174+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -87338,7 +89483,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375163+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -87553,7 +89698,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375131+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -87624,7 +89769,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375121+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -87695,7 +89840,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375110+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -87767,7 +89912,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375099+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -87903,7 +90048,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375076+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -87967,7 +90112,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375065+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -88096,7 +90241,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375043+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-18"
   },
   {
@@ -88160,7 +90305,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375031+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -88224,7 +90369,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375019+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -88295,7 +90440,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.375007+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -88367,7 +90512,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.374995+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "ok"
   },
   {
@@ -88422,7 +90567,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.374920+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -88610,7 +90755,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.374893+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -88704,7 +90849,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.374882+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -88798,7 +90943,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.374871+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -88892,7 +91037,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.374861+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -88986,7 +91131,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.374849+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -89056,7 +91201,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.374836+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -89150,7 +91295,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.374814+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-13"
   },
   {
@@ -89339,7 +91484,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-12-09T03:45:24.374769+00:00",
-    "osv_checked": "2026-12-09",
+    "osv_checked": "2026-12-23",
     "affected_cpe_check": "no_cpes:2026-12-15"
   },
   {
@@ -93460,7 +95605,7 @@
     "dependabot_url": null,
     "first_seen": "2026-12-05T00:58:12.694960+00:00",
     "osv_checked": "2026-12-19",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-145179",
@@ -105663,7 +107808,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-28T02:45:49.202859+00:00",
     "osv_checked": "2026-11-28",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-129243",
@@ -114727,7 +116872,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-11-23T14:35:59.428854+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-99744",
@@ -118268,7 +120413,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-21T01:32:36.045713+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-118436",
@@ -118323,7 +120468,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-21T01:32:36.045692+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-118233",
@@ -118378,7 +120523,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-21T01:32:36.045685+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-118028",
@@ -118433,7 +120578,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-21T01:32:36.045678+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-117517",
@@ -118488,7 +120633,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-21T01:32:36.045671+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-116830",
@@ -118543,7 +120688,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-21T01:32:36.045663+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-116600",
@@ -118598,7 +120743,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-21T01:32:36.045656+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-116561",
@@ -118653,7 +120798,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-21T01:32:36.045646+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-106012",
@@ -118708,7 +120853,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-21T01:32:36.045638+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-76466",
@@ -120156,7 +122301,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-20T18:39:15.041173+00:00",
     "osv_checked": "2026-12-19",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-131795",
@@ -120217,7 +122362,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-20T10:04:11.811539+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-130010",
@@ -121036,7 +123181,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-20T01:51:35.415906+00:00",
     "osv_checked": "2026-11-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-126708",
@@ -121883,7 +124028,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.104895+00:00",
     "osv_checked": "2026-11-19",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-129496",
@@ -122196,7 +124341,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-19T19:09:41.104857+00:00",
     "osv_checked": "2026-12-04",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-128090",
@@ -126830,7 +128975,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-19T00:25:40.857547+00:00",
     "osv_checked": "2026-11-19",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-61532",
@@ -128051,7 +130196,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-18T17:18:56.518830+00:00",
     "osv_checked": "2026-11-18",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-130650",
@@ -184924,7 +187069,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-07T08:47:12.739021+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-87112",
@@ -186801,7 +188946,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-06T21:33:45.134740+00:00",
     "osv_checked": "2026-11-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-123792",
@@ -194010,7 +196155,7 @@
     "dependabot_url": null,
     "first_seen": "2026-11-04T19:48:16.598388+00:00",
     "osv_checked": "2026-11-18",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-77779",
@@ -286621,7 +288766,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.519959+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-15905",
@@ -287944,7 +290089,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497405+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-53593",
@@ -288006,7 +290151,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497392+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-53591",
@@ -288068,7 +290213,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497380+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-48812",
@@ -288130,7 +290275,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497349+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-54159",
@@ -288192,7 +290337,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497337+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-44177",
@@ -288319,7 +290464,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497315+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-61873",
@@ -288374,7 +290519,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497304+00:00",
     "osv_checked": "2026-12-22",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-61457",
@@ -288436,7 +290581,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497293+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-58409",
@@ -288498,7 +290643,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497283+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-6847",
@@ -288553,7 +290698,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497269+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57805",
@@ -288608,7 +290753,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497258+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57804",
@@ -288669,7 +290814,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497247+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57803",
@@ -288730,7 +290875,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497233+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57802",
@@ -288791,7 +290936,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497220+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57801",
@@ -288846,7 +290991,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497210+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57800",
@@ -288901,7 +291046,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497198+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57799",
@@ -288956,7 +291101,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497187+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57798",
@@ -289011,7 +291156,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497175+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57796",
@@ -289066,7 +291211,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497165+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57795",
@@ -289121,7 +291266,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497153+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57794",
@@ -289176,7 +291321,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497140+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57793",
@@ -289231,7 +291376,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497129+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57792",
@@ -289286,7 +291431,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497118+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57791",
@@ -289341,7 +291486,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497107+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57790",
@@ -289396,7 +291541,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497096+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57789",
@@ -289451,7 +291596,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497085+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57788",
@@ -289506,7 +291651,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497074+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57743",
@@ -289561,7 +291706,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497062+00:00",
     "osv_checked": "2026-12-22",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-15514",
@@ -289617,7 +291762,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.497050+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65052",
@@ -290098,7 +292243,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.494132+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-59084",
@@ -290378,7 +292523,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T22:32:01.493619+00:00",
     "osv_checked": "2026-12-22",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-56844",
@@ -292550,7 +294695,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T15:57:45.601312+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2023-23605",
@@ -297535,7 +299680,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T15:57:45.590803+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-66398",
@@ -297597,7 +299742,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T15:57:45.590792+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-66397",
@@ -297659,7 +299804,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T15:57:45.590778+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65497",
@@ -297714,7 +299859,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T15:57:45.590767+00:00",
     "osv_checked": "2026-12-10",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65493",
@@ -297769,7 +299914,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T15:57:45.590755+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-59544",
@@ -297830,7 +299975,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T15:57:45.590744+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-64796",
@@ -297885,7 +300030,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T15:57:45.590734+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-60026",
@@ -297940,7 +300085,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T15:57:45.590721+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57517",
@@ -297995,7 +300140,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T15:57:45.590700+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-42380",
@@ -298056,7 +300201,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T15:57:45.590630+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-40725",
@@ -298117,7 +300262,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T15:57:45.590617+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-39472",
@@ -298178,7 +300323,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T15:57:45.590592+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-110018",
@@ -302736,7 +304881,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T04:36:23.239405+00:00",
     "osv_checked": "2026-12-22",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-66745",
@@ -302791,7 +304936,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T04:36:23.239345+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-59932",
@@ -302854,7 +304999,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T04:36:23.239334+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-59933",
@@ -302917,7 +305062,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T04:36:23.239322+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-59931",
@@ -302979,7 +305124,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T04:36:23.239311+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-40521",
@@ -303041,7 +305186,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T04:36:23.239300+00:00",
     "osv_checked": "2026-10-24",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-49108",
@@ -303102,7 +305247,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T04:36:23.239289+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-39445",
@@ -303163,7 +305308,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T04:36:23.239278+00:00",
     "osv_checked": "2026-12-22",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-49107",
@@ -303224,7 +305369,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T04:36:23.239267+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-39446",
@@ -303285,7 +305430,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-24T04:36:23.239255+00:00",
     "osv_checked": "2026-12-22",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-14270",
@@ -311838,7 +313983,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529704+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65581",
@@ -311893,7 +314038,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529605+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65579",
@@ -311948,7 +314093,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529597+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65578",
@@ -312003,7 +314148,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529591+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65577",
@@ -312058,7 +314203,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529584+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65576",
@@ -312113,7 +314258,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529576+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65575",
@@ -312168,7 +314313,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529508+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65574",
@@ -312223,7 +314368,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529502+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65573",
@@ -312278,7 +314423,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529494+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65572",
@@ -312333,7 +314478,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529488+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65571",
@@ -312388,7 +314533,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529481+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65556",
@@ -312443,7 +314588,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529474+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65552",
@@ -312498,7 +314643,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529467+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-65549",
@@ -312559,7 +314704,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529460+00:00",
     "osv_checked": "2026-12-10",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-28139",
@@ -312682,7 +314827,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529448+00:00",
     "osv_checked": "2026-10-23",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-57859",
@@ -312744,7 +314889,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529366+00:00",
     "osv_checked": "2026-10-23",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-17544",
@@ -312981,7 +315126,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529345+00:00",
     "osv_checked": "2026-12-09",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2025-58214",
@@ -313036,7 +315181,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.529198+00:00",
     "osv_checked": "2026-12-21",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-14237",
@@ -313274,7 +315419,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.528489+00:00",
     "osv_checked": "2026-12-20",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-8457",
@@ -313594,7 +315739,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T23:11:38.527949+00:00",
     "osv_checked": "2026-12-11",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-114625",
@@ -314357,7 +316502,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-23T13:29:17.933355+00:00",
     "osv_checked": "2026-12-22",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-94268",
@@ -316000,7 +318145,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-22T19:58:23.116212+00:00",
     "osv_checked": "2026-11-06",
-    "affected_cpe_check": "no_cpes:2026-12-09"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-108357",
@@ -416527,7 +418672,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-18T22:27:16.009751+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2025-53782",
@@ -440738,7 +442883,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-16T19:22:14.706022+00:00",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-85908",
@@ -516962,7 +519107,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-03T14:55:45.884676+00:00",
     "osv_checked": "2026-12-19",
-    "affected_cpe_check": "no_cpes:2026-11-23"
+    "affected_cpe_check": "no_cpes:2026-12-23"
   },
   {
     "cve_id": "CVE-2026-97660",
@@ -519058,7 +521203,7 @@
     "dependabot_url": null,
     "first_seen": "2026-10-02T20:10:26.643559+00:00",
     "affected_cpe_check": "no_cpes:2026-11-23",
-    "osv_checked": "2026-12-09"
+    "osv_checked": "2026-12-23"
   },
   {
     "cve_id": "CVE-2026-95326",
