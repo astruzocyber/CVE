@@ -1,5 +1,120 @@
 [
   {
+    "cve_id": "CVE-2026-110355",
+    "description": "In imperia CMS before 11.8.0, the unauthenticated cgi-bin/site_active.pl endpoint passes request parameters directly into Imperia::SiteActive->process, where the TEMPLATE parameter can be used as an Imperia view template name. A crafted {SITE_ACTIVE} template value escapes the generated include wrapper, injects attacker-controlled template output, and then reaches the post-conversion pipeline. This allows unauthenticated server-side template injection and can trigger the PHPExec converter for command execution when a PHP binary is available.",
+    "cvss_score": 9.2,
+    "cvss_version": "CVSS V40",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-1336"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 53.7,
+    "risk_score_breakdown": {
+      "cvss_raw": 9.2,
+      "cvss_component": 53.7,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": null,
+    "osv_fixed_versions": [],
+    "affected": [
+      "php/php"
+    ],
+    "matched_keywords": [],
+    "source": "nvd",
+    "published": "2026-12-26T00:18:26.963",
+    "nvd_last_modified": "2026-12-26T00:18:26.963",
+    "vuln_status": "Received",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-26T05:50:00.631815+00:00",
+    "osv_checked": "2026-12-26"
+  },
+  {
+    "cve_id": "CVE-2026-160086",
+    "description": "authentik before 2026.5.9 and 2026.8.0 before 2026.8.7 contains an authentication bypass vulnerability in the proxy outpost's nginx forward-auth handler that lets requests skip session checks. Unauthenticated attackers can send crafted paths beginning with /outpost.goauthentik.io containing encoded traversal sequences, which nginx resolves to protected upstream resources, gaining anonymous read and write access to protected applications.",
+    "cvss_score": 9.1,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-436"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 53.1,
+    "risk_score_breakdown": {
+      "cvss_raw": 9.1,
+      "cvss_component": 53.1,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-160086",
+    "osv_fixed_versions": [
+      {
+        "package": null,
+        "ecosystem": null,
+        "fixed": "a7bb822b1adda35c6c5b6481cc72d5f91f0c1bda",
+        "repo": "https://github.com/goauthentik/authentik"
+      }
+    ],
+    "affected": [
+      "nginx/nginx"
+    ],
+    "matched_keywords": [],
+    "source": "nvd",
+    "published": "2026-12-26T02:18:54.173",
+    "nvd_last_modified": "2026-12-26T02:18:54.343",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-26T05:50:00.629399+00:00",
+    "osv_checked": "2026-12-26"
+  },
+  {
     "cve_id": "CVE-2026-160022",
     "description": "Taskosaur before 0.1.4 contains an incorrect authorization vulnerability in RolesGuard that allows authenticated users to access other tenants' Jira and Trello integrations by supplying their own organizationId. Attackers who know a victim's project or workspace UUID can append the organizationId query parameter to use stored credentials, import projects, change sync settings, or delete integrations.",
     "cvss_score": 7.6,
@@ -456996,7 +457111,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-16T08:47:00.646051+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-20"
   },
   {
@@ -457061,7 +457176,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T22:54:36.646928+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-10-23"
   },
   {
@@ -457292,7 +457407,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T22:54:36.645486+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-11"
   },
   {
@@ -457349,7 +457464,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T22:54:36.645478+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-18"
   },
   {
@@ -457406,7 +457521,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T22:54:36.645471+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-20"
   },
   {
@@ -457463,7 +457578,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T22:54:36.645464+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-10"
   },
   {
@@ -457589,7 +457704,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T22:54:36.645448+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-18"
   },
   {
@@ -457646,7 +457761,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T22:54:36.645441+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-10"
   },
   {
@@ -459685,7 +459800,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T16:25:01.977524+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-23"
   },
   {
@@ -459742,7 +459857,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T16:25:01.977476+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-13"
   },
   {
@@ -459799,7 +459914,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T16:25:01.977443+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-19"
   },
   {
@@ -459856,7 +459971,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T16:25:01.977121+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-21"
   },
   {
@@ -460841,7 +460956,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T08:53:22.440290+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-20"
   },
   {
@@ -460899,7 +461014,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T08:53:22.440280+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-11"
   },
   {
@@ -460956,7 +461071,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T08:53:22.440264+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-11"
   },
   {
@@ -461020,7 +461135,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T08:53:22.440254+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-10-23"
   },
   {
@@ -461077,7 +461192,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T08:53:22.440245+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-22"
   },
   {
@@ -461134,7 +461249,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T08:53:22.440231+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-09"
   },
   {
@@ -461191,7 +461306,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T08:53:22.440219+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-09"
   },
   {
@@ -461249,7 +461364,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-15T08:53:22.440208+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-12-18"
   },
   {
@@ -462495,7 +462610,7 @@
     "severity": null,
     "dependabot_url": null,
     "first_seen": "2026-10-14T22:59:41.583865+00:00",
-    "affected_cpe_check": "no_cpes:2026-12-12",
+    "affected_cpe_check": "no_cpes:2026-12-26",
     "osv_checked": "2026-10-22"
   },
   {
