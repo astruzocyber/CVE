@@ -1,5 +1,264 @@
 [
   {
+    "cve_id": "CVE-2026-81735",
+    "description": "startServer.ts in the mcp-http-server package of UI-TARS-desktop defaulted its listen address to '::' when no host was given, so startSseAndStreamableHttpMcpServer bound the Streamable HTTP and SSE MCP transports to every interface, and its authentication middleware was optional: middlewares are applied only when a caller supplies them. The @agent-infra/mcp-server-commands and @agent-infra/mcp-server-filesystem entry points call startSseAndStreamableHttpMcpServer with a host and port alone and pass no middleware, so neither server required a credential. The commands server exposes a run_command tool that hands its caller-supplied command string to promisify(child_process.exec), so any unauthenticated client able to reach the port could run arbitrary commands as the user running the server, and the filesystem server exposed its file read and write tools on the same terms. The listen default became 127.0.0.1 in commit c2ad42e3eb9b27830db41a3e6f51ca7179d9b168; the package version stayed at 1.2.4 across that change, so the boundary is the commit rather than a release.",
+    "cvss_score": 10.0,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-306"
+    ],
+    "epss_score": 0.00534,
+    "epss_percentile": 0.46372,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 35.2,
+    "risk_score_breakdown": {
+      "cvss_raw": 10.0,
+      "cvss_component": 35.0,
+      "cvss_weight": "35.0% of (CVSS/10)",
+      "epss_raw": 0.00534,
+      "epss_component": 0.2,
+      "epss_weight": "40.0% of EPSS probability",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +25.0 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": false
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-81735",
+    "osv_fixed_versions": [
+      {
+        "package": null,
+        "ecosystem": null,
+        "fixed": "c2ad42e3eb9b27830db41a3e6f51ca7179d9b168",
+        "repo": "https://github.com/bytedance/UI-TARS-desktop"
+      }
+    ],
+    "affected": [],
+    "matched_keywords": [
+      "news: reported exploited"
+    ],
+    "source": "nvd",
+    "published": "2026-08-27T17:21:03.677",
+    "nvd_last_modified": "2026-09-23T17:17:43.500",
+    "vuln_status": "Deferred",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-29T09:34:51.411418+00:00",
+    "osv_checked": "2026-12-29"
+  },
+  {
+    "cve_id": "CVE-2026-21257",
+    "description": "Improper neutralization of special elements used in a command ('command injection') in GitHub Copilot and Visual Studio allows an authorized attacker to elevate privileges over a network.",
+    "cvss_score": 8.0,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "LOW",
+      "user_interaction": "REQUIRED"
+    },
+    "cwe_ids": [
+      "CWE-77"
+    ],
+    "epss_score": 0.00889,
+    "epss_percentile": 0.61223,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 28.4,
+    "risk_score_breakdown": {
+      "cvss_raw": 8.0,
+      "cvss_component": 28.0,
+      "cvss_weight": "35.0% of (CVSS/10)",
+      "epss_raw": 0.00889,
+      "epss_component": 0.4,
+      "epss_weight": "40.0% of EPSS probability",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +25.0 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": false
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": null,
+    "osv_fixed_versions": [],
+    "affected": [],
+    "matched_keywords": [
+      "GitHub Copilot"
+    ],
+    "source": "nvd",
+    "published": "2026-02-10T18:16:27.483",
+    "nvd_last_modified": "2026-12-29T02:26:18.403",
+    "vuln_status": "Analyzed",
+    "nvd_fix_versions": [
+      {
+        "vendor": "microsoft",
+        "product": "visual_studio_2022",
+        "fixed": "17.14.26",
+        "fix_type": "before"
+      }
+    ],
+    "nvd_reference_links": [
+      {
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21257",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      }
+    ],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-29T09:34:51.411354+00:00",
+    "osv_checked": "2026-12-29"
+  },
+  {
+    "cve_id": "CVE-2026-21256",
+    "description": "Improper neutralization of special elements used in a command ('command injection') in GitHub Copilot and Visual Studio allows an unauthorized attacker to execute code over a network.",
+    "cvss_score": 8.8,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "REQUIRED"
+    },
+    "cwe_ids": [
+      "CWE-77",
+      "CWE-94"
+    ],
+    "epss_score": 0.01159,
+    "epss_percentile": 0.68912,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 31.3,
+    "risk_score_breakdown": {
+      "cvss_raw": 8.8,
+      "cvss_component": 30.8,
+      "cvss_weight": "35.0% of (CVSS/10)",
+      "epss_raw": 0.01159,
+      "epss_component": 0.5,
+      "epss_weight": "40.0% of EPSS probability",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +25.0 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": false
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": null,
+    "osv_fixed_versions": [],
+    "affected": [],
+    "matched_keywords": [
+      "GitHub Copilot"
+    ],
+    "source": "nvd",
+    "published": "2026-02-10T18:16:27.330",
+    "nvd_last_modified": "2026-12-29T02:26:18.143",
+    "vuln_status": "Analyzed",
+    "nvd_fix_versions": [
+      {
+        "vendor": "microsoft",
+        "product": "visual_studio_2022",
+        "fixed": "17.14.26",
+        "fix_type": "before"
+      }
+    ],
+    "nvd_reference_links": [
+      {
+        "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-21256",
+        "tags": [
+          "Vendor Advisory"
+        ]
+      }
+    ],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-29T09:34:51.411341+00:00",
+    "osv_checked": "2026-12-29"
+  },
+  {
+    "cve_id": "CVE-2026-161361",
+    "description": "getID3 before 1.9.29 contains an allocation of resources without limits vulnerability in its ASF parser and FLV AMFReader::readArray() that trusts file-supplied entry counts as loop bounds. Attackers can supply a crafted ASF or FLV file under 100 bytes to getID3::analyze() to exhaust the PHP memory_limit and terminate the process.",
+    "cvss_score": 7.5,
+    "cvss_version": "CVSS V31",
+    "cvss_vector_components": {
+      "attack_vector": "NETWORK",
+      "attack_complexity": "LOW",
+      "privileges_required": "NONE",
+      "user_interaction": "NONE"
+    },
+    "cwe_ids": [
+      "CWE-770"
+    ],
+    "epss_score": null,
+    "epss_percentile": null,
+    "kev": false,
+    "kev_date_added": null,
+    "kev_due_date": null,
+    "kev_ransomware_use": false,
+    "kev_required_action": null,
+    "kev_notes": null,
+    "risk_score": 43.8,
+    "risk_score_breakdown": {
+      "cvss_raw": 7.5,
+      "cvss_component": 43.8,
+      "cvss_weight": "58.3% of (CVSS/10)",
+      "epss_raw": null,
+      "epss_component": 0.0,
+      "epss_weight": "n/a (missing)",
+      "kev_bonus": 0.0,
+      "kev_weight": "flat +41.7 if in CISA KEV",
+      "capped": false,
+      "weight_redistributed": true
+    },
+    "risk_score_prev": null,
+    "epss_score_prev": null,
+    "osv_id": "CVE-2026-161361",
+    "osv_fixed_versions": [
+      {
+        "package": null,
+        "ecosystem": null,
+        "fixed": "a5c1e57a944d670043be4374796aba2563274615",
+        "repo": "https://github.com/jamesheinrich/getid3"
+      }
+    ],
+    "affected": [
+      "php/php"
+    ],
+    "matched_keywords": [],
+    "source": "nvd",
+    "published": "2026-12-29T02:25:35.473",
+    "nvd_last_modified": "2026-12-29T02:25:35.473",
+    "vuln_status": "Received",
+    "nvd_fix_versions": [],
+    "nvd_reference_links": [],
+    "severity": null,
+    "dependabot_url": null,
+    "first_seen": "2026-12-29T09:34:51.411028+00:00",
+    "osv_checked": "2026-12-29"
+  },
+  {
     "cve_id": "CVE-2026-155261",
     "description": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
     "cvss_score": 7.2,
@@ -35,8 +294,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 50.4,
+    "epss_score_prev": 0.00584,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -105,8 +364,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 60.2,
+    "epss_score_prev": 0.02231,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -200,7 +459,7 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": null,
+    "risk_score_prev": 57.2,
     "epss_score_prev": null,
     "osv_id": null,
     "osv_fixed_versions": [],
@@ -255,7 +514,7 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": null,
+    "risk_score_prev": 54.3,
     "epss_score_prev": null,
     "osv_id": "CVE-2026-160967",
     "osv_fixed_versions": [
@@ -316,8 +575,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 26.3,
+    "epss_score_prev": 0.0028,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -372,8 +631,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 30.2,
+    "epss_score_prev": 0.00263,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -428,8 +687,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 34.4,
+    "epss_score_prev": 0.00312,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -484,8 +743,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 26.4,
+    "epss_score_prev": 0.00422,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -540,8 +799,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 28.8,
+    "epss_score_prev": 0.0024,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -596,8 +855,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 28.8,
+    "epss_score_prev": 0.0024,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -652,8 +911,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 28.4,
+    "epss_score_prev": 0.00305,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -709,8 +968,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 28.5,
+    "epss_score_prev": 0.00568,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -766,8 +1025,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 30.9,
+    "epss_score_prev": 0.00187,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -822,8 +1081,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 34.5,
+    "epss_score_prev": 0.00407,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -879,8 +1138,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 34.4,
+    "epss_score_prev": 0.00258,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -935,8 +1194,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 30.9,
+    "epss_score_prev": 0.00327,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -991,8 +1250,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 25.0,
+    "epss_score_prev": 0.00401,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -1048,8 +1307,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 24.9,
+    "epss_score_prev": 0.00288,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -1104,8 +1363,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 28.4,
+    "epss_score_prev": 0.00258,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -1160,8 +1419,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 25.3,
+    "epss_score_prev": 0.00233,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -1216,8 +1475,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 26.3,
+    "epss_score_prev": 0.0024,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -1272,8 +1531,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 28.5,
+    "epss_score_prev": 0.00434,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -1329,8 +1588,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 31.9,
+    "epss_score_prev": 0.0024,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -1385,8 +1644,8 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": null,
-    "epss_score_prev": null,
+    "risk_score_prev": 25.0,
+    "epss_score_prev": 0.00526,
     "osv_id": null,
     "osv_fixed_versions": [],
     "affected": [
@@ -1442,7 +1701,7 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": null,
+    "risk_score_prev": 43.8,
     "epss_score_prev": null,
     "osv_id": "CVE-2026-160790",
     "osv_fixed_versions": [
@@ -1503,7 +1762,7 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": null,
+    "risk_score_prev": 44.9,
     "epss_score_prev": null,
     "osv_id": "CVE-2026-161185",
     "osv_fixed_versions": [
@@ -1565,7 +1824,7 @@
       "capped": false,
       "weight_redistributed": true
     },
-    "risk_score_prev": null,
+    "risk_score_prev": 43.8,
     "epss_score_prev": null,
     "osv_id": "CVE-2026-161188",
     "osv_fixed_versions": [
@@ -2897,7 +3156,7 @@
     "matched_keywords": [],
     "source": "nvd",
     "published": "2026-12-23T19:18:30.897",
-    "nvd_last_modified": "2026-12-28T16:20:27.437",
+    "nvd_last_modified": "2026-12-29T05:20:04.677",
     "vuln_status": "Received",
     "nvd_fix_versions": [],
     "nvd_reference_links": [],
@@ -10353,7 +10612,7 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 35.1,
+    "risk_score_prev": 60.1,
     "epss_score_prev": 0.01991,
     "osv_id": null,
     "osv_fixed_versions": [],
@@ -10367,7 +10626,7 @@
     ],
     "source": "nvd",
     "published": "2026-12-17T20:18:28.637",
-    "nvd_last_modified": "2026-12-28T20:19:13.477",
+    "nvd_last_modified": "2026-12-29T05:19:53.813",
     "vuln_status": "Undergoing Analysis",
     "nvd_fix_versions": [
       {
@@ -12140,7 +12399,7 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 28.8,
+    "risk_score_prev": 31.3,
     "epss_score_prev": 0.01283,
     "osv_id": null,
     "osv_fixed_versions": [],
@@ -72426,7 +72685,7 @@
       "capped": false,
       "weight_redistributed": false
     },
-    "risk_score_prev": 30.1,
+    "risk_score_prev": 27.2,
     "epss_score_prev": 0.00823,
     "osv_id": null,
     "osv_fixed_versions": [],
@@ -145313,7 +145572,8 @@
       "apache/axis"
     ],
     "matched_keywords": [
-      "CISA KEV"
+      "CISA KEV",
+      "news: reported exploited"
     ],
     "source": "nvd",
     "published": "2026-11-06T16:18:59.763",
